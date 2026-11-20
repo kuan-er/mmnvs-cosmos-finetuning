@@ -1,0 +1,23 @@
+{
+  "source_kit": "/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120",
+  "reason": "Independent private repository; third-party runtime source is vendored, not an active submodule.",
+  "relocated_upstream_metadata": [
+    {
+      "original": "project/.gitignore",
+      "archived": "provenance/upstream-metadata/project/.gitignore"
+    },
+    {
+      "original": "project/GEN3C/.gitignore",
+      "archived": "provenance/upstream-metadata/project/GEN3C/.gitignore"
+    },
+    {
+      "original": "project/.gitmodules",
+      "archived": "provenance/upstream-metadata/project/.gitmodules"
+    },
+    {
+      "original": "project/GEN3C/.gitmodules",
+      "archived": "provenance/upstream-metadata/project/GEN3C/.gitmodules"
+    }
+  ],
+  "note": "Recorded nested git rev-parse values may refer to the enclosing MMNVS repository; they are not independently verified upstream submodule commits."
+}

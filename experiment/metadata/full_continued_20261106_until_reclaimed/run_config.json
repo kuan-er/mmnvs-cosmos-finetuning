@@ -1,0 +1,477 @@
+{
+  "args": {
+    "lora_run_dir": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/lora",
+    "init_adapter": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/lora/adapter_last.pt",
+    "checkpoint_dir": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/models",
+    "output_dir": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed",
+    "batch_size": 12,
+    "samples_per_gpu": null,
+    "warmup_samples_per_gpu": null,
+    "until_reclaimed": true,
+    "keep_last_checkpoints": 2,
+    "save_after_first_update": true,
+    "lr": 1e-06,
+    "warmup_steps": 4,
+    "validate_every": 25,
+    "checkpoint_every": 25,
+    "seed": 43,
+    "resume_checkpoint": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full/checkpoints/step_000063",
+    "evaluate_only": false,
+    "resource_probe": false,
+    "steps": null
+  },
+  "trainable_dit_parameters": 7237257216,
+  "merged_projections": [
+    {
+      "layer": "blocks.block0.blocks.0.block.attn.to_q",
+      "max_relative_error": 1.2232987523086707e-07
+    },
+    {
+      "layer": "blocks.block0.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.0287427402455412e-07
+    },
+    {
+      "layer": "blocks.block0.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block0.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block1.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.0829672952263492e-07
+    },
+    {
+      "layer": "blocks.block1.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.4677881159591427e-07
+    },
+    {
+      "layer": "blocks.block1.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block1.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block2.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.271259213362999e-07
+    },
+    {
+      "layer": "blocks.block2.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.406681873045413e-07
+    },
+    {
+      "layer": "blocks.block2.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block2.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block3.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.5937872397599224e-07
+    },
+    {
+      "layer": "blocks.block3.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.299532716555734e-07
+    },
+    {
+      "layer": "blocks.block3.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block3.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block4.blocks.0.block.attn.to_q",
+      "max_relative_error": 3.147273847129985e-07
+    },
+    {
+      "layer": "blocks.block4.blocks.0.block.attn.to_v",
+      "max_relative_error": 3.2848783662920237e-07
+    },
+    {
+      "layer": "blocks.block4.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block4.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block5.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.117200244883849e-07
+    },
+    {
+      "layer": "blocks.block5.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.692133531976893e-07
+    },
+    {
+      "layer": "blocks.block5.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block5.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block6.blocks.0.block.attn.to_q",
+      "max_relative_error": 1.881110363766865e-07
+    },
+    {
+      "layer": "blocks.block6.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.1055140465158587e-07
+    },
+    {
+      "layer": "blocks.block6.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block6.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block7.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.4669701478520994e-07
+    },
+    {
+      "layer": "blocks.block7.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.391163788980752e-07
+    },
+    {
+      "layer": "blocks.block7.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block7.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block8.blocks.0.block.attn.to_q",
+      "max_relative_error": 3.1534704178458675e-07
+    },
+    {
+      "layer": "blocks.block8.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.533873025764505e-07
+    },
+    {
+      "layer": "blocks.block8.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block8.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block9.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.62333729603006e-07
+    },
+    {
+      "layer": "blocks.block9.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.35202582336192e-07
+    },
+    {
+      "layer": "blocks.block9.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block9.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block10.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.3617303699348323e-07
+    },
+    {
+      "layer": "blocks.block10.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.510692141153408e-07
+    },
+    {
+      "layer": "blocks.block10.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block10.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block11.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.2635147676230468e-07
+    },
+    {
+      "layer": "blocks.block11.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.1809645760754466e-07
+    },
+    {
+      "layer": "blocks.block11.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block11.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block12.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.7585166904052353e-07
+    },
+    {
+      "layer": "blocks.block12.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.11251205399378e-07
+    },
+    {
+      "layer": "blocks.block12.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block12.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block13.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.591221625216276e-07
+    },
+    {
+      "layer": "blocks.block13.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.5742214546084525e-07
+    },
+    {
+      "layer": "blocks.block13.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block13.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block14.blocks.0.block.attn.to_q",
+      "max_relative_error": 1.6180711944134114e-07
+    },
+    {
+      "layer": "blocks.block14.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.268221347918662e-07
+    },
+    {
+      "layer": "blocks.block14.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block14.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block15.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.863095368752368e-07
+    },
+    {
+      "layer": "blocks.block15.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.2649629796330906e-07
+    },
+    {
+      "layer": "blocks.block15.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block15.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block16.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.358671360422674e-07
+    },
+    {
+      "layer": "blocks.block16.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.3667409157120461e-07
+    },
+    {
+      "layer": "blocks.block16.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block16.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block17.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.35283045503741e-07
+    },
+    {
+      "layer": "blocks.block17.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.8790176331192975e-07
+    },
+    {
+      "layer": "blocks.block17.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block17.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block18.blocks.0.block.attn.to_q",
+      "max_relative_error": 1.8097186062151954e-07
+    },
+    {
+      "layer": "blocks.block18.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.0053854626599734e-07
+    },
+    {
+      "layer": "blocks.block18.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block18.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block19.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.140610174936657e-07
+    },
+    {
+      "layer": "blocks.block19.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.439568711574963e-07
+    },
+    {
+      "layer": "blocks.block19.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block19.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block20.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.68788711734231e-07
+    },
+    {
+      "layer": "blocks.block20.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.2261241231157948e-07
+    },
+    {
+      "layer": "blocks.block20.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block20.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block21.blocks.0.block.attn.to_q",
+      "max_relative_error": 3.494881396706384e-07
+    },
+    {
+      "layer": "blocks.block21.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.328762051052519e-07
+    },
+    {
+      "layer": "blocks.block21.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block21.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block22.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.693142773732378e-07
+    },
+    {
+      "layer": "blocks.block22.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.3542714783424093e-07
+    },
+    {
+      "layer": "blocks.block22.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block22.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block23.blocks.0.block.attn.to_q",
+      "max_relative_error": 1.6638528142489693e-07
+    },
+    {
+      "layer": "blocks.block23.blocks.0.block.attn.to_v",
+      "max_relative_error": 1.853049127482553e-07
+    },
+    {
+      "layer": "blocks.block23.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block23.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block24.blocks.0.block.attn.to_q",
+      "max_relative_error": 1.8615266193652754e-07
+    },
+    {
+      "layer": "blocks.block24.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.1864999154371157e-07
+    },
+    {
+      "layer": "blocks.block24.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block24.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block25.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.485121083051554e-07
+    },
+    {
+      "layer": "blocks.block25.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.176623818893953e-07
+    },
+    {
+      "layer": "blocks.block25.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block25.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block26.blocks.0.block.attn.to_q",
+      "max_relative_error": 2.2363092310260622e-07
+    },
+    {
+      "layer": "blocks.block26.blocks.0.block.attn.to_v",
+      "max_relative_error": 3.330586709493571e-07
+    },
+    {
+      "layer": "blocks.block26.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block26.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block27.blocks.0.block.attn.to_q",
+      "max_relative_error": 1.4947305069653544e-07
+    },
+    {
+      "layer": "blocks.block27.blocks.0.block.attn.to_v",
+      "max_relative_error": 2.1563765456098437e-07
+    },
+    {
+      "layer": "blocks.block27.blocks.1.block.attn.to_q",
+      "max_relative_error": 0.0
+    },
+    {
+      "layer": "blocks.block27.blocks.1.block.attn.to_v",
+      "max_relative_error": 0.0
+    }
+  ],
+  "world_size": 4,
+  "parameter_storage": "FP32 master parameters with BF16 FSDP forward/backward",
+  "manifest_sha256": "572ea17863feab16b0a865d36e6687e5fafeb2a8459d6c75f2150f5bf2be3e63"
+}

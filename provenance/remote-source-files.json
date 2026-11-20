@@ -1,0 +1,3134 @@
+{
+  "exported_at_unix": 1795151294.2823114,
+  "files": [
+    {
+      "path": "project/.gitignore",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/.gitignore",
+      "bytes": 1139,
+      "sha256": "5eaa28845da9d9c21bba29c544d30a80f95c126d0cb380997b90c9619f4c84fe"
+    },
+    {
+      "path": "project/.gitmodules",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/.gitmodules",
+      "bytes": 212,
+      "sha256": "460331bc099e3005c0ba5f8b321bc279dc08ac8869315d143b7c6cc0645cbc18"
+    },
+    {
+      "path": "project/README.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/README.md",
+      "bytes": 7252,
+      "sha256": "445441d2cad0a90218b845de72c4c24a64d5e017000de3efc5f9b5c3046600be"
+    },
+    {
+      "path": "project/camera_sequence_generation.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/camera_sequence_generation.py",
+      "bytes": 27785,
+      "sha256": "0433685d10170f8f734d8f3a176a189ee6fe8fb88c6e5b09fc2c3b2ce5698e04"
+    },
+    {
+      "path": "project/create_rendering_image_input.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/create_rendering_image_input.py",
+      "bytes": 25494,
+      "sha256": "55a692af646fcf4fa8e757866985e3b0b54c48dfd5ef3185fac6e8fc3d91453b"
+    },
+    {
+      "path": "project/diffusion_only.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/diffusion_only.py",
+      "bytes": 11962,
+      "sha256": "6c532e3a4b5130acd9974ba205ef6f900e1c0f0adb683531f922cebc04d706d0"
+    },
+    {
+      "path": "project/evaluate_video_quality.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/evaluate_video_quality.py",
+      "bytes": 39333,
+      "sha256": "c893d08c15b8b4bf49acf8b653d7f3d3cd812f008e5d8a9946fbcac774e22eba"
+    },
+    {
+      "path": "project/generate_rendering_video.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/generate_rendering_video.py",
+      "bytes": 6101,
+      "sha256": "17536de43d8c1041e33f38e38ac81fd2bdd0bc2f66e593b8f38fb32b47f329ba"
+    },
+    {
+      "path": "project/generate_vod_depths.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/generate_vod_depths.py",
+      "bytes": 3391,
+      "sha256": "6a24ecff2dc8bbadcee4c2f72c9f41c3e77efac826b2f2ce59ef77552c374cff"
+    },
+    {
+      "path": "project/monocular_depth_estimation.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/monocular_depth_estimation.py",
+      "bytes": 11057,
+      "sha256": "f76ff4b657e81c1e1672b41a57141bae003ff40b53207a3fd733b239e9e89c88"
+    },
+    {
+      "path": "project/pixi.lock",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/pixi.lock",
+      "bytes": 337879,
+      "sha256": "62ab2d637700249f2260f50183ac445908a1c8f682f3d8f850c5dc2f7c13124f"
+    },
+    {
+      "path": "project/pixi.toml",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/pixi.toml",
+      "bytes": 10094,
+      "sha256": "9eec6b63f78b2fc17b9568f607618918fea5f7f6094520a1cb722b570134ba8e"
+    },
+    {
+      "path": "project/predict_dense_depth.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/predict_dense_depth.py",
+      "bytes": 51585,
+      "sha256": "d1c18e6e99d6b37bb61728b1768d17b34c48f47bac7623a7f1368228fa9cc5f3"
+    },
+    {
+      "path": "project/prepare_vod_examples.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/prepare_vod_examples.py",
+      "bytes": 6484,
+      "sha256": "7ec88644242286e3e68c050a6df2d7e9759c53f9fb8e0d82fedccabb817b1be8"
+    },
+    {
+      "path": "project/video_metrics.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/video_metrics.py",
+      "bytes": 17070,
+      "sha256": "2e7962344822e1ed043ba28e26a06e261ee52f6bf83627e74eb02807f8007a1b"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/DA-2K.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/DA-2K.md",
+      "bytes": 1948,
+      "sha256": "1ad263ca142391da0bc91925a5123487ee867e3ec8237e6be7201fdf59a02a7e"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/LICENSE",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/README.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/README.md",
+      "bytes": 9904,
+      "sha256": "987d1ab991c1b149276a0426bec7d8f3472d85c29ec976d96ea657aa960fad50"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/app.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/app.py",
+      "bytes": 3250,
+      "sha256": "52fe296af84ccb9a784e5e7c8a204b817fe150eefbdea81e07010c3415acf4f4"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/requirements.txt",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/requirements.txt",
+      "bytes": 77,
+      "sha256": "017b7b1ae65f7a8980ab82cdc7f0402d038fd2f9dfde8b701c37331851b22cd3"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/run.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/run.py",
+      "bytes": 3043,
+      "sha256": "b8beab6341314bc864cfc0283e0e303f55571af4e2e456c3d3afbc4aae67249a"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/run_video.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/run_video.py",
+      "bytes": 3750,
+      "sha256": "208c173e383c0515a3a23d35b2a4cde816560f1c01af19913fc4dedc4b1cf32c"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2.py",
+      "bytes": 15178,
+      "sha256": "d22df8d0da44c8525ebed898fd9c33b3acfcda919a84d577cc2a08bfd3d50ac1"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dpt.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dpt.py",
+      "bytes": 7391,
+      "sha256": "7cc9a29b41d31e1628e5c8b8705e25ae95bc6490f779dbb695297ce2341566f5"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/__init__.py",
+      "bytes": 382,
+      "sha256": "e3c28c7b775165b6844000eb69f44d104d6c3803ac7da5d59f6ac3ecfb46d9d8"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/attention.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/attention.py",
+      "bytes": 2343,
+      "sha256": "0d2410ce8b8b4499a6b0cdab939ae2bceab8971efd8660d999b0f3088f28cbf7"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/block.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/block.py",
+      "bytes": 9332,
+      "sha256": "093266ea08084c7cce7b8ddd779ecfaaa13055735faa8a7d68b5924f385b395b"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/drop_path.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/drop_path.py",
+      "bytes": 1160,
+      "sha256": "949100aac4d9c19c9d65319dbd362886c5d46a72d7586ba4fd500e9f1d51570c"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/layer_scale.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/layer_scale.py",
+      "bytes": 823,
+      "sha256": "356817b5d1390737128cbcc03a5333fd3060b73beae478772282ccb851d0ef85"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/mlp.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/mlp.py",
+      "bytes": 1272,
+      "sha256": "c18c5b3f021408597a473bb710070ec3fb3b39f5a2e42e88ae83ced425a608b5"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/patch_embed.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/patch_embed.py",
+      "bytes": 2832,
+      "sha256": "b3f82e19926c9cfb63f10136aca5e8a723bde1ad62dae1d04f90d405f9439baf"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/swiglu_ffn.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/dinov2_layers/swiglu_ffn.py",
+      "bytes": 1859,
+      "sha256": "df81d9901240214edc1831ce1b77558dcd6227b29a2f000fc5f546df55d2d09a"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/util/blocks.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/util/blocks.py",
+      "bytes": 3987,
+      "sha256": "351aa24b8af4bef923ebe3bed5e5e8503b08e39bf06ee045d6444a485a2036a8"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/util/transform.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/depth_anything_v2/util/transform.py",
+      "bytes": 6075,
+      "sha256": "a97df1dbb687457a40c387fdc3482edee7ddc5c142c7d2735ca6235a8ae2885f"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/README.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/README.md",
+      "bytes": 4621,
+      "sha256": "659b050b538d5832899c093b83b5fb48e50c3431cf84f1f05bbdc8152b81c9d2"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_to_pointcloud.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_to_pointcloud.py",
+      "bytes": 5031,
+      "sha256": "d4d30d0ce76c2fdbf539cd97bed01948d7506acd8fe75481ab4b32c4170310d7"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/dist_train.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/dist_train.sh",
+      "bytes": 730,
+      "sha256": "1daaa9092a51cc1e972219fd04902baf09e290bb7a2221e9e6287895f565fef1"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/requirements.txt",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/requirements.txt",
+      "bytes": 50,
+      "sha256": "e46b77335e73e73884ca465deac9c63f572e71e19ceeb1396d138415d3ec4771"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/run.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/run.py",
+      "bytes": 3518,
+      "sha256": "ce2ecbb342933ff442f6fefab14ef5f5b7aea42c7987325f6f3166c9c73f84cb"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/train.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/train.py",
+      "bytes": 9401,
+      "sha256": "1461b9a4ffc880085b3a1d193d052da5ce416a999421c65b792267e65fccfb10"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/dataset/hypersim.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/dataset/hypersim.py",
+      "bytes": 2719,
+      "sha256": "4b0d8a02bf824c44333db2ffc5325040d9225431d0c277765fd67b6ca7447617"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/dataset/kitti.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/dataset/kitti.py",
+      "bytes": 1864,
+      "sha256": "30794974e677419313d6f0e29f9e8467e059a03e6d68eb1a17123b1c5476bc11"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/dataset/transform.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/dataset/transform.py",
+      "bytes": 9563,
+      "sha256": "684a884faf897d0be24b18fb215140d0226dd62b8b27cb8aab740f9066715965"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/dataset/vkitti2.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/dataset/vkitti2.py",
+      "bytes": 1807,
+      "sha256": "e6951506752e4bbedc683c25f3197aeafe02fda191fb63a496f3d5a027ddfc40"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2.py",
+      "bytes": 15177,
+      "sha256": "0ceeaecd4e8026f8218694014642515fb7a0943c1833b75edc91ae7a79ac9690"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dpt.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dpt.py",
+      "bytes": 7417,
+      "sha256": "120698fd0ad9a4d169b4b9ef26035ad0cb11eed4089af53e07e38f5717024b1d"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/__init__.py",
+      "bytes": 382,
+      "sha256": "e3c28c7b775165b6844000eb69f44d104d6c3803ac7da5d59f6ac3ecfb46d9d8"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/attention.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/attention.py",
+      "bytes": 2343,
+      "sha256": "0d2410ce8b8b4499a6b0cdab939ae2bceab8971efd8660d999b0f3088f28cbf7"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/block.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/block.py",
+      "bytes": 9332,
+      "sha256": "093266ea08084c7cce7b8ddd779ecfaaa13055735faa8a7d68b5924f385b395b"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/drop_path.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/drop_path.py",
+      "bytes": 1160,
+      "sha256": "949100aac4d9c19c9d65319dbd362886c5d46a72d7586ba4fd500e9f1d51570c"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/layer_scale.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/layer_scale.py",
+      "bytes": 823,
+      "sha256": "356817b5d1390737128cbcc03a5333fd3060b73beae478772282ccb851d0ef85"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/mlp.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/mlp.py",
+      "bytes": 1272,
+      "sha256": "c18c5b3f021408597a473bb710070ec3fb3b39f5a2e42e88ae83ced425a608b5"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/patch_embed.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/patch_embed.py",
+      "bytes": 2832,
+      "sha256": "b3f82e19926c9cfb63f10136aca5e8a723bde1ad62dae1d04f90d405f9439baf"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/swiglu_ffn.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/dinov2_layers/swiglu_ffn.py",
+      "bytes": 1859,
+      "sha256": "df81d9901240214edc1831ce1b77558dcd6227b29a2f000fc5f546df55d2d09a"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/util/blocks.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/util/blocks.py",
+      "bytes": 3987,
+      "sha256": "351aa24b8af4bef923ebe3bed5e5e8503b08e39bf06ee045d6444a485a2036a8"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/util/transform.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/depth_anything_v2/util/transform.py",
+      "bytes": 6075,
+      "sha256": "a97df1dbb687457a40c387fdc3482edee7ddc5c142c7d2735ca6235a8ae2885f"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/util/dist_helper.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/util/dist_helper.py",
+      "bytes": 1343,
+      "sha256": "97eb1d0eaa639c2599813c3b5578cb39d9d415efe99aea1ff7cf6eab1ea8e9c8"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/util/loss.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/util/loss.py",
+      "bytes": 472,
+      "sha256": "4acc0c1c805bc16dba34e7bd0ee9ffb9ba50d374868412cf96dffff087023a2b"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/util/metric.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/util/metric.py",
+      "bytes": 1010,
+      "sha256": "595ae2f0c8bda88f6588d35b199b5ec9d4ba7ad531f58bd593d5ef4d28263794"
+    },
+    {
+      "path": "project/Depth-Estimation/Depth-Anything-V2/metric_depth/util/utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2/metric_depth/util/utils.py",
+      "bytes": 647,
+      "sha256": "e69aa66e267e9b251826dbb0386b6f47fdd5fc4a4e2bfd1c98405f4bb1be526b"
+    },
+    {
+      "path": "project/GEN3C/.gitignore",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/.gitignore",
+      "bytes": 4536,
+      "sha256": "29ce3dc2d14a278269ddeb09f688f46674c75fa007e4f721a1b6895679e7e49b"
+    },
+    {
+      "path": "project/GEN3C/.gitmodules",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/.gitmodules",
+      "bytes": 995,
+      "sha256": "895008b5a3b97842b4a881275b2c399bb493500564599ea2c09acc3fb2facd5b"
+    },
+    {
+      "path": "project/GEN3C/.pre-commit-config.yaml",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/.pre-commit-config.yaml",
+      "bytes": 1733,
+      "sha256": "ffce8f259c4d55532e19f81a4979554fae32bd1a4c879b73072c3d2161202ac3"
+    },
+    {
+      "path": "project/GEN3C/ATTRIBUTIONS.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/ATTRIBUTIONS.md",
+      "bytes": 175588,
+      "sha256": "de364197fee1db179864a70b5c0eddbae1f6c0f0fdbf86d3379e339cf3e4f655"
+    },
+    {
+      "path": "project/GEN3C/CONTRIBUTING.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/CONTRIBUTING.md",
+      "bytes": 2479,
+      "sha256": "3532eeb72f6ac61361f20434b0390b5efe3db17db2093f0524b6f6c1fe2c3888"
+    },
+    {
+      "path": "project/GEN3C/Dockerfile",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/Dockerfile",
+      "bytes": 2465,
+      "sha256": "0930b18a70f057520290dc0f946064435418c9992786a9d0af50118c256f9f57"
+    },
+    {
+      "path": "project/GEN3C/INSTALL.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/INSTALL.md",
+      "bytes": 2381,
+      "sha256": "40faa2c66e7de23aab36730e574ec60ceb36f47fd5aca5a98b474cd1dd66a588"
+    },
+    {
+      "path": "project/GEN3C/LICENSE",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/LICENSE",
+      "bytes": 11356,
+      "sha256": "7382b1cf711e7a7c7af9816e0e07b49b91e7149b7c6d347225f98800fcb1f1c2"
+    },
+    {
+      "path": "project/GEN3C/README.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/README.md",
+      "bytes": 13340,
+      "sha256": "a8f2951a23aefdbc22ea7c1e3778eba9de99da68a1b8ffaac76415584a569d21"
+    },
+    {
+      "path": "project/GEN3C/cosmos-predict1.yaml",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos-predict1.yaml",
+      "bytes": 923,
+      "sha256": "f3cfa761aae45d50b7d5ac048a842ff3c5003595ef4baa1530141e4e5d8a7a0a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/__init__.py",
+      "bytes": 693,
+      "sha256": "c5bf2715ec0d055ed63c9f053cb2dd49298f959cd37d21912960b4455786d77e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/model.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/model.py",
+      "bytes": 31499,
+      "sha256": "048fb34b657a83dd24f9b636ed228873231b23a9898797665526f9de7ba4a9f6"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/train.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/train.py",
+      "bytes": 3309,
+      "sha256": "037210bfad0c12a5bfa554eb308030ef2475438d1d976766d421605d46b010f8"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/trainer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/trainer.py",
+      "bytes": 12510,
+      "sha256": "bccfe2c5d37649b9d5dee26b24be9675cf6296810ca1e35eac8120f3dac2ed84"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/callbacks/video_sampling_teacher_forcing.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/callbacks/video_sampling_teacher_forcing.py",
+      "bytes": 17554,
+      "sha256": "0a70198c2c3c9d7c1c19bbe7d50fe9dc3aeeb3249fbcbda2721349e81cc8bf86"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/config.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/config.py",
+      "bytes": 4125,
+      "sha256": "4b079ae846dcc8aa934bc0deb73ea05e27e563f36484be5e25182a298b4222b0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/registry.py",
+      "bytes": 3187,
+      "sha256": "df2e605fd0c404c73ac5c30eb07ff74148d3b65cbb9208f49e2a07755f2f92ff"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/base/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/base/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/base/callbacks.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/base/callbacks.py",
+      "bytes": 1433,
+      "sha256": "ba60b47161288446626fe6d08c3ca98cdfdcf67f440d706f057f84a321a96351"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/base/dataloader.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/base/dataloader.py",
+      "bytes": 2294,
+      "sha256": "aa589c20edec2a91fb7434982b04b624034703aa9badd07aa6e13c56be3793e7"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/base/dataset.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/base/dataset.py",
+      "bytes": 1421,
+      "sha256": "a9e897417a831edc3ddaf28427eacf63cb50f0dabcf051e195158aa7163abb00"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/base/model.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/base/model.py",
+      "bytes": 20307,
+      "sha256": "1d207f9f49684e530b66c85d4b178c321c18e0e1b3aa7ed0d73f1823c3465d44"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/base/model_config.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/base/model_config.py",
+      "bytes": 32527,
+      "sha256": "02eade44e7188a5a7030557cca67d7fc3dfc3aecb6eb75c6364ac65ccc70d1d5"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/base/model_parallel.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/base/model_parallel.py",
+      "bytes": 1401,
+      "sha256": "b99e871884c8e1e2de74f9d254bc8f8959ed0c6aff7f0ca7910a3a55f34dfbfb"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/base/optim.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/base/optim.py",
+      "bytes": 3109,
+      "sha256": "eeec67174c392c4c32509c8b840479acf56d1070fbf58fb32ebe53eff6736087"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/base/tokenizer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/base/tokenizer.py",
+      "bytes": 5475,
+      "sha256": "ebfbda52478c3d32447071aaa944884acefe76288c79ce2ec16a547e6c6719fa"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/experiment/video2video/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/experiment/video2video/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/experiment/video2video/basic.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/experiment/video2video/basic.py",
+      "bytes": 5603,
+      "sha256": "009f7a47af837e102f773d4ce6711e4724668ea14c991366be764ba353a7a31c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/configs/inference/inference_config.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/configs/inference/inference_config.py",
+      "bytes": 3760,
+      "sha256": "ad329ba2be0e858b5a1e6d54083c1321c6e4ed9eb466ea3cce0be8d12db993f6"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/datasets/dataset_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/datasets/dataset_utils.py",
+      "bytes": 6569,
+      "sha256": "8b1d76c1d1172501bedac39ecce43c0c8f86c3ed05563cbe29f19cc7b77ba652"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/datasets/video_dataset.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/datasets/video_dataset.py",
+      "bytes": 7133,
+      "sha256": "174aeb29ba557c2b9833e07908c8d1cdfbab87669b730d2e816db9ee35d0ebc0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/inference.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/inference.py",
+      "bytes": 5093,
+      "sha256": "7dc6db08408bd957ae61cbc101f8f07656fb7ce3afc953e7e5cc7f0febaea74f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/model.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/model.py",
+      "bytes": 11931,
+      "sha256": "992c108e1e9894b91e197932db6e0667e4d7726e653e32dc14f0b144bb057d4d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/network.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/network.py",
+      "bytes": 9502,
+      "sha256": "3072f40aac994a95bc6ac4289bbd442d363ae6746220d8dde3d30163e56fe62a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/utils.py",
+      "bytes": 4615,
+      "sha256": "c25281ea78e11480ea6a37bbdadb71d832f21dd3cb76d77df9901af636666269"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/config/config_latent_diffusion_decoder.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/config/config_latent_diffusion_decoder.py",
+      "bytes": 2374,
+      "sha256": "82b0ef15cbbcdc8152988802593fce3249f0be820f4bb3ab2df22c8cbbf3d0c0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/config/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/config/registry.py",
+      "bytes": 4133,
+      "sha256": "7ae9e34f92977cdab94e478f39cd0e085cb27d1ca2a20ad12f7b2ddfda87e6b2"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/config/base/conditioner.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/config/base/conditioner.py",
+      "bytes": 2213,
+      "sha256": "8726063c589f7fece08433e0414014dcfb1b4107972badea9dae7259076c4305"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/config/inference/cosmos_diffusiondecoder_7b.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/diffusion_decoder/config/inference/cosmos_diffusiondecoder_7b.py",
+      "bytes": 3241,
+      "sha256": "5522200eb0f8419d6fc882f3046924ae48dfe4ce55c9c368d2eba0ed3389186a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/inference/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/inference/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/inference/base.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/inference/base.py",
+      "bytes": 4874,
+      "sha256": "39959ba7e5132246e59bf439303ba3373061c28896d3df63a5a264b846c7cfb7"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/inference/video2world.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/inference/video2world.py",
+      "bytes": 6092,
+      "sha256": "2ce6530e98790d153e05fa0b76a3f1ab5831a876b2cb69cda5b3649d999a31f8"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/inference/world_generation_pipeline.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/inference/world_generation_pipeline.py",
+      "bytes": 44719,
+      "sha256": "8fcf8104e8d004db9d75ba774777051c81a4d7555a30d8ceb2f2acd472227807"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/modules/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/modules/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/modules/attention.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/modules/attention.py",
+      "bytes": 11684,
+      "sha256": "62841845ffdef7fd3d05a13d0b702a6d709d002a273c88abdd47697a236b145a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/modules/embedding.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/modules/embedding.py",
+      "bytes": 28391,
+      "sha256": "42e596ad810c6520d4a32e8c069fc87ac7b767f0bc86af28628ab93048df194d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/modules/linear.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/modules/linear.py",
+      "bytes": 8381,
+      "sha256": "9d98450ef25ccea74b74c9b212a81d51e8139714d6db5d058401e1f9803e00e4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/modules/mlp.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/modules/mlp.py",
+      "bytes": 5842,
+      "sha256": "252d5553bac819c33157884fd4901a9985c1207e6f9d2fd9c8f5439ad78d9872"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/modules/mm_projector.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/modules/mm_projector.py",
+      "bytes": 3936,
+      "sha256": "907012429cdfbb7d95fb3103e73f915ca66cd9d83212cb2e319339ebe24230d4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/modules/normalization.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/modules/normalization.py",
+      "bytes": 3521,
+      "sha256": "ba53372ba12131f1415983b866f9dfdfe219d34d74392345419e309abf1bd0ed"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/networks/transformer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/networks/transformer.py",
+      "bytes": 22370,
+      "sha256": "8ba879378e204b1dcabaf44d37514fd6005eaf8206a4045294ddebedf92ff157"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/networks/vit.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/networks/vit.py",
+      "bytes": 15018,
+      "sha256": "1bb1d6e74373026e24986032392706bd220ec68f1c620a0adbe2cd575997db24"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/tokenizer/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/tokenizer/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/tokenizer/discrete_video.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/tokenizer/discrete_video.py",
+      "bytes": 14972,
+      "sha256": "f0c6a9cff892b59f9dac41edb0d394f3417dc65d13b4b75f2729ad668aa58109"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/tokenizer/image_text_tokenizer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/tokenizer/image_text_tokenizer.py",
+      "bytes": 14813,
+      "sha256": "f943ffbbdcd4c96db3a0f0ace19ce4eccaf1ea812fb97495b7b92fa80415e88f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/tokenizer/modules.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/tokenizer/modules.py",
+      "bytes": 21707,
+      "sha256": "f2ddf4cae97c28021d1397fac27f495a6e4fccd260b76475c2217562045da255"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/tokenizer/networks.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/tokenizer/networks.py",
+      "bytes": 2793,
+      "sha256": "e38f85099de62252ef993c51134335f91efeb32e2df9778d4d5eeb8f27c4ca88"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/tokenizer/patching.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/tokenizer/patching.py",
+      "bytes": 11820,
+      "sha256": "a5cde944f3b68e765bd99edad8f7cb386e385341f04d9cba3a2922aa0d4d3e06"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/tokenizer/quantizers.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/tokenizer/quantizers.py",
+      "bytes": 6563,
+      "sha256": "1d74638d8b79faaf5f3befe48fc6f0e7fface8d5f115a76d8d9dced6d75a17ff"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/tokenizer/text_tokenizer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/tokenizer/text_tokenizer.py",
+      "bytes": 17108,
+      "sha256": "ae0ab5f2271da726055faa7bd00d0906841565ee75a291945b4e857c69ed5439"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/tokenizer/tokenizer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/tokenizer/tokenizer.py",
+      "bytes": 14649,
+      "sha256": "2ee5f83d0b2e71b5492bc6202f1d43721d493cb3f1528c88d83f85e96aef4a61"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/tokenizer/utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/tokenizer/utils.py",
+      "bytes": 2907,
+      "sha256": "a59233caeed0bb6e4a5554ee502e4d11a832eecfb42d8523b65918df42647f74"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/training/model.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/training/model.py",
+      "bytes": 57921,
+      "sha256": "ec689dc7c027ff57ee648a02ae8cc3d52ec42bb7cff35e448fb5040058421534"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/training/modules/attention.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/training/modules/attention.py",
+      "bytes": 33473,
+      "sha256": "a52cd116a191922d0089a0efd5f7d7acbe7a9219f9d4f6a69000094fb6e38b41"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/training/networks/transformer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/training/networks/transformer.py",
+      "bytes": 59676,
+      "sha256": "92bd4c04b05b9ac640da6113110a265057a4fb0bfb741c8fdec6cd844ad6aeef"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/utils/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/utils/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/utils/checkpoint.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/utils/checkpoint.py",
+      "bytes": 28189,
+      "sha256": "cf23120d62e934e46b9bcbb1ccd442e92f880113eae05978158af31d94604be5"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/utils/inference.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/utils/inference.py",
+      "bytes": 13534,
+      "sha256": "4a704af66370833d89464ab8a60f86f60b044e51d388e3741881b3e640ee6cfe"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/utils/misc.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/utils/misc.py",
+      "bytes": 2791,
+      "sha256": "2cd921c8bec6e6ae2a955862a0991524d3968b4faa1fee0ba759fe1ca35ff921"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/utils/parallel.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/utils/parallel.py",
+      "bytes": 9636,
+      "sha256": "1a8cece78d534938a8dcb7ecfde786215aca7734b927d879f6c3a160dc18895a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/autoregressive/utils/sampling.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/autoregressive/utils/sampling.py",
+      "bytes": 7303,
+      "sha256": "6e72852c70ebb8f7699d8f189018afe2ce1d877782e2353cc3cdc46cf99b019f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/t5_text_encoder.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/t5_text_encoder.py",
+      "bytes": 5238,
+      "sha256": "bd206729521f9012a7906faec0f314e21664ab4c3b9b1f2d1ca816f4e68a3e3f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/aegis/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/aegis/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/aegis/aegis.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/aegis/aegis.py",
+      "bytes": 5760,
+      "sha256": "39d6da74fee1e19fb63f5f7cb43b8fef1022e4a50fa12e7425e09d133000e1a1"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/aegis/categories.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/aegis/categories.py",
+      "bytes": 10146,
+      "sha256": "2cd81e0fbaf8daff818b54b1a7cf903216fbd360b0757e8978087c3747c54329"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/blocklist/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/blocklist/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/blocklist/blocklist.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/blocklist/blocklist.py",
+      "bytes": 9356,
+      "sha256": "a35beb259097e2c7ef14eaa8eebe5362fd99c40f6c5624bb48939e5fbdded062"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/blocklist/utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/blocklist/utils.py",
+      "bytes": 1549,
+      "sha256": "b7396ad6df519facf6de642fd0b7ced40b0da330a367b0e47fb5f8e0c41b6b0c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/common/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/common/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/common/core.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/common/core.py",
+      "bytes": 2853,
+      "sha256": "6a5d367c0f069db0be5927a41314bd014229d4d6300cb16a2e54309107d8105b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/common/io_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/common/io_utils.py",
+      "bytes": 2658,
+      "sha256": "1d08bb87f3bebf58ffc004d198de4900d02831739a3af5c31ae14c6a131de673"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/common/presets.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/common/presets.py",
+      "bytes": 2845,
+      "sha256": "bfe0d7776ab5c824270fe32de7a1097ed63a40316f49f4a7381b90e539d28f07"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/face_blur_filter/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/face_blur_filter/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/face_blur_filter/blur_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/face_blur_filter/blur_utils.py",
+      "bytes": 1320,
+      "sha256": "d9d02eb97655d2b05fd30b4d32b3fa79e5b3c39729e97c7b8281e50be6660be2"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/face_blur_filter/face_blur_filter.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/face_blur_filter/face_blur_filter.py",
+      "bytes": 8807,
+      "sha256": "f9e4e1605ac94f00a712e19dc6270746d9b0ef954bb98a780d0bee9a68e8c4b0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/face_blur_filter/retinaface_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/face_blur_filter/retinaface_utils.py",
+      "bytes": 4703,
+      "sha256": "9af6faa279cce505e66ad0a10cc414c1057f83fd963bde240f4ba95852bf6bb7"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/llamaGuard3/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/llamaGuard3/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/llamaGuard3/categories.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/llamaGuard3/categories.py",
+      "bytes": 1115,
+      "sha256": "a9e4cbefe8611716e0b326f9d713209581be9fe835d1d959ef26f613634fd672"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/llamaGuard3/llamaGuard3.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/llamaGuard3/llamaGuard3.py",
+      "bytes": 5004,
+      "sha256": "a9bda820d62d04037404a8f0ef5c272a6efa9428f16b70dd24f6a6f153b820fb"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/video_content_safety_filter/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/video_content_safety_filter/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/video_content_safety_filter/model.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/video_content_safety_filter/model.py",
+      "bytes": 2035,
+      "sha256": "0ace6981f84912e1e01e158348dd8eb44a8d76eefe258abc39e7fdd51bccb320"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/video_content_safety_filter/video_content_safety_filter.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/video_content_safety_filter/video_content_safety_filter.py",
+      "bytes": 7047,
+      "sha256": "417037c6d25a9c50ec80545105ddf91802072bda8e343ac180b054c9c63d5d5b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/auxiliary/guardrail/video_content_safety_filter/vision_encoder.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/auxiliary/guardrail/video_content_safety_filter/vision_encoder.py",
+      "bytes": 1879,
+      "sha256": "199947b97279e9021208eef8970199a95352de7f71005a1210027d0d9e3ffb63"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/callbacks/every_n.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/callbacks/every_n.py",
+      "bytes": 3407,
+      "sha256": "8c543b3b72e8ff3ed39c82bfad5d508e3794920a64d159328019e6c1de74d87c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/callbacks/grad_clip.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/callbacks/grad_clip.py",
+      "bytes": 2657,
+      "sha256": "ff78ea286310e3a3cb85c5385cd2b92fc2fd8eb009b4f4a31e6e09cc42e7b9e0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/checkpointer/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/checkpointer/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/checkpointer/base.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/checkpointer/base.py",
+      "bytes": 4539,
+      "sha256": "e30823223c614781a63d8313b123a9dd089debd1ea978586e547b3718de31ca4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/checkpointer/ddp.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/checkpointer/ddp.py",
+      "bytes": 20544,
+      "sha256": "f0c4f2fb8f455de1c8642bfa811ddc5b1bfb1710ce2329669a958e72108a0f7c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/checkpointer/peft_checkpointer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/checkpointer/peft_checkpointer.py",
+      "bytes": 5480,
+      "sha256": "d4f4c3e2870cabe268a60464440bad6e3a2ea0c8ed9a44791859c04c14b3b982"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/checkpointer/safe_broadcast.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/checkpointer/safe_broadcast.py",
+      "bytes": 3642,
+      "sha256": "f29f77bbf682ba49b4e3972a2f6ec124b984bf53fb460ddc7d67a28e26f0f63a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/checkpointer/tp.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/checkpointer/tp.py",
+      "bytes": 1982,
+      "sha256": "8160ea730a453de6d3cffc0fe6ae133b27118ea68fa00ccf8a480607401e7f7b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/conditioner.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/conditioner.py",
+      "bytes": 12546,
+      "sha256": "07c375f44f35d933b3f60c87439dddcf5ad5464a991287c2a5fd208cf54ac599"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/types.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/types.py",
+      "bytes": 1260,
+      "sha256": "8d6e48dcd8ed6e3633b8ed3e941c732d7d9faf2daa02bb242290115cd7bf380e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/checkpointers/ema_fsdp_checkpointer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/checkpointers/ema_fsdp_checkpointer.py",
+      "bytes": 2214,
+      "sha256": "5930c984e011eb60d01fd6fc20650bfca893c100a69d4125aa4f6d4d7961e4f9"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/config.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/config.py",
+      "bytes": 1951,
+      "sha256": "0ce9770a19c6b1c97a8273cb28d420025480e9dbc7f6a07b30817545951e7111"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/registry.py",
+      "bytes": 2969,
+      "sha256": "6d9199ba10886a8c8eca1bb18a803224a70b68346f940d952a6935eebeb45fd4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/base/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/base/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/base/conditioner.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/base/conditioner.py",
+      "bytes": 8878,
+      "sha256": "a49a27343b607693e7a9dfaa72c86b9856668c883ae004756d2d237dbda955a5"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/base/model.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/base/model.py",
+      "bytes": 2632,
+      "sha256": "a323fe470a5bc84bf9d130ef8cedf238fbad2aff9acf2023ed3ed0c2da39cfe4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/base/net.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/base/net.py",
+      "bytes": 2338,
+      "sha256": "e5c895f62ba8334171c51770ad04bfb072bc7f20414a91eef986c97cc16350fe"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/base/tokenizer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/base/tokenizer.py",
+      "bytes": 2036,
+      "sha256": "ddfb1c04a2839924e14b8f7cbb4bb0f4943ca491094787664434a127639a613e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/inference/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/inference/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-gen3c.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-gen3c.py",
+      "bytes": 2036,
+      "sha256": "be903356da46d3c2418e5f4a1a286f569a3fc036760417a720960b59d54da6b8"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-text2world-multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-text2world-multiview.py",
+      "bytes": 1794,
+      "sha256": "212f9e9059cd0a15e57decc89077ede1575cd0da2830a11487bd65441525549c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-text2world.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-text2world.py",
+      "bytes": 6081,
+      "sha256": "12c98622b6286e1cab0abc5bc4545e1a3a1c93c1623d1f1c5b86d3902140190c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-video2world-multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-video2world-multiview.py",
+      "bytes": 1946,
+      "sha256": "7aee1c4cf2febee5336544632608000157250aeebbe15f480533056e44cc1321"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-video2world.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-video2world.py",
+      "bytes": 6327,
+      "sha256": "09fd36cbfa248a93c325182fcf4e28957618cb30491502249f3698cc238661f0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-world-interpolator.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/config/inference/cosmos-1-diffusion-world-interpolator.py",
+      "bytes": 3843,
+      "sha256": "5f973f2a5fc7b5ca6b1614424a61b670392c7c90271433b1881091f7d86be173"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/functional/batch_ops.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/functional/batch_ops.py",
+      "bytes": 1869,
+      "sha256": "2d4ef2fff46b2c67e46667e8f6830e1aa08cccec6484aa51ac49ade0644304c9"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/functional/multi_step.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/functional/multi_step.py",
+      "bytes": 1889,
+      "sha256": "18f765e8942c9f5625c02c6020d04c88eb2c98417541ccd07ca6527c07ac86d7"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/functional/runge_kutta.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/functional/runge_kutta.py",
+      "bytes": 9376,
+      "sha256": "7b500a1152f391e6e1436298990340eca79c1bdbc29e5254db54d9be425544f9"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/cache_3d.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/cache_3d.py",
+      "bytes": 20324,
+      "sha256": "ca22b7443ce0d86cad62eb130bce08a8769ebea31d9d08e6dddf2b119e7a405c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/camera_sequence_generation.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/camera_sequence_generation.py",
+      "bytes": 27785,
+      "sha256": "0433685d10170f8f734d8f3a176a189ee6fe8fb88c6e5b09fc2c3b2ce5698e04"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/camera_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/camera_utils.py",
+      "bytes": 13977,
+      "sha256": "365cdd2c4e40a3b52f3987569bfc481b4abeb1692a06cc45b42072b6613dec72"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/create_rendering_image_input.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/create_rendering_image_input.py",
+      "bytes": 25494,
+      "sha256": "55a692af646fcf4fa8e757866985e3b0b54c48dfd5ef3185fac6e8fc3d91453b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/data_loader_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/data_loader_utils.py",
+      "bytes": 5803,
+      "sha256": "28fc8605181435b506738adc9f36f7ecd2cb2f877a651dfb08dea8525012bf34"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/diffusion_only.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/diffusion_only.py",
+      "bytes": 11962,
+      "sha256": "6c532e3a4b5130acd9974ba205ef6f900e1c0f0adb683531f922cebc04d706d0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/evaluate_video_quality.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/evaluate_video_quality.py",
+      "bytes": 39333,
+      "sha256": "c893d08c15b8b4bf49acf8b653d7f3d3cd812f008e5d8a9946fbcac774e22eba"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/forward_warp_utils_pytorch.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/forward_warp_utils_pytorch.py",
+      "bytes": 33206,
+      "sha256": "7dbabd89e575ece66eb87bec8b10622b38ffdd253c1391ab80337336975fde6d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/gen3c_dynamic.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/gen3c_dynamic.py",
+      "bytes": 15774,
+      "sha256": "8c243449078e0666eb06119b4b6ba6b161b3dc5b1378813e7bed20632aacc0fb"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/gen3c_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/gen3c_multiview.py",
+      "bytes": 14953,
+      "sha256": "61d235367df07462e6b4f8c19e9dcb37d2735935797387f47783880138caefa4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/gen3c_persistent.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/gen3c_persistent.py",
+      "bytes": 33275,
+      "sha256": "aabc431981a016abce37098d30ea9601ea098b545dd6a77b28b8d34e0bada9fd"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/gen3c_pipeline.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/gen3c_pipeline.py",
+      "bytes": 13157,
+      "sha256": "1515a8ed3dfa8b224a878ad7ef86e01d06dfa9b355e8566113e0fe0d69537e52"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/gen3c_single_image.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/gen3c_single_image.py",
+      "bytes": 20440,
+      "sha256": "3486b76c914d4d14ad3cf5ac1dab96e8c45d96111244a1af553d25149f321611"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/generate_rendering_video.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/generate_rendering_video.py",
+      "bytes": 6101,
+      "sha256": "17536de43d8c1041e33f38e38ac81fd2bdd0bc2f66e593b8f38fb32b47f329ba"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/inference_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/inference_utils.py",
+      "bytes": 38554,
+      "sha256": "ec6f6382090eb3142c3c681b17f9b854502fc85f74e532eb50a5da9f6969bc35"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/ray_triangle_intersection_warp.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/ray_triangle_intersection_warp.py",
+      "bytes": 9786,
+      "sha256": "9b0ef0443d048e2b69d282a3f14e3079a5e0dc9968d695ae6e4b0e091bb266eb"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/text2world.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/text2world.py",
+      "bytes": 7075,
+      "sha256": "c3c01d68bb546178bf4ee8a307b828a12ac5a58e54e8b57cb078e95f4b57146d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/text2world_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/text2world_multiview.py",
+      "bytes": 8749,
+      "sha256": "3e22c061e85d949bca8d9953bff284a06ef6b3b9e943ccfa3ba186462e8527c4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/video2world.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/video2world.py",
+      "bytes": 8021,
+      "sha256": "e01e433dbcb03fd17f9f7c3e83eb62469db2e4021c09bfbc4bf3b8a7e1d9660c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/video2world_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/video2world_multiview.py",
+      "bytes": 9986,
+      "sha256": "1ec0e4ef194bf3f44a4ace4daea18939f7261f1d549f90e2140b86d1d49462da"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/video_metrics.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/video_metrics.py",
+      "bytes": 17070,
+      "sha256": "2e7962344822e1ed043ba28e26a06e261ee52f6bf83627e74eb02807f8007a1b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/vipe_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/vipe_utils.py",
+      "bytes": 9283,
+      "sha256": "1311a4b8e454f3554ca8a2a07e652a499d6f5a51c59810766942d2f86fa33a8e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/world_generation_pipeline.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/world_generation_pipeline.py",
+      "bytes": 59369,
+      "sha256": "bb33d858a60d7bbde7557a06f835116d3da1be813773bb061461a415821520ad"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/inference/world_interpolator.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/inference/world_interpolator.py",
+      "bytes": 9565,
+      "sha256": "099e5a8139b02c7ed1bf29391f84840091bb640e2f241850deb1c6011ecb4dcc"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/model/bu_model_world_interpolator.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/model/bu_model_world_interpolator.py",
+      "bytes": 13733,
+      "sha256": "d231b5a83ee170b6ef4ce9ac4512d73dc7dc7dab7b8e8b54886efb09153ab756"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/model/model_gen3c.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/model/model_gen3c.py",
+      "bytes": 6214,
+      "sha256": "96602f2af525988cc0f7aa552bfe0435872ecef908f6aa639fe926a21d2cee64"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/model/model_t2w.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/model/model_t2w.py",
+      "bytes": 10159,
+      "sha256": "65f3b7d0116895a3bd3f32c161116d5d40b4b7edd0455fe7877dd957a6fa5155"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/model/model_t2w_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/model/model_t2w_multiview.py",
+      "bytes": 4766,
+      "sha256": "215a3bbef867b62d8bd1339fc74a88aaa2f5d5fdf89bdac6bddfe9e8d445bbac"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/model/model_v2w.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/model/model_v2w.py",
+      "bytes": 12426,
+      "sha256": "bda5c193a3dc2c437b80e3730527bd9aa86989c50ffc638e8c95a94176c5d2b4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/model/model_v2w_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/model/model_v2w_multiview.py",
+      "bytes": 12004,
+      "sha256": "bbca9830fad87abbfd4a3cbd682c8e8219fd5dd6f068c1379005edcecacaf8e4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/model/model_world_interpolator.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/model/model_world_interpolator.py",
+      "bytes": 30538,
+      "sha256": "a2e7ff2bd74440d04a1bfe1201908769feefd3a79c8193745030e2310f93fb56"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/module/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/module/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/module/attention.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/module/attention.py",
+      "bytes": 12246,
+      "sha256": "1c655b3d98ae08f213b5125ef9e5f5b2d43fe02b9f757eeef199a090802d6015"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/module/blocks.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/module/blocks.py",
+      "bytes": 21404,
+      "sha256": "8f5389ee71657a041dba323be87fcf6853a4a1d038fdc31a8c2bae67b348f396"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/module/parallel.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/module/parallel.py",
+      "bytes": 6638,
+      "sha256": "663376f0fb0fda77a7192bc261b7cb1f98c2ae1155a255669770871ede448a83"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/module/position_embedding.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/module/position_embedding.py",
+      "bytes": 20165,
+      "sha256": "0e6b39b45b03d728a7922b53ce4463a74ae0323d2e3ac06ff183a5b479a6d631"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/module/pretrained_vae.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/module/pretrained_vae.py",
+      "bytes": 22144,
+      "sha256": "26f82c840d3caa70e1c687b2ad7554795d369367b8a883cef96fdbf138b93937"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/module/timm.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/module/timm.py",
+      "bytes": 3706,
+      "sha256": "e7aa0ebc1d53da753c8a900aeec09c4dd2264a5c31b9df1d05dd8c99a832c436"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/modules/denoiser_scaling.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/modules/denoiser_scaling.py",
+      "bytes": 1226,
+      "sha256": "352442f55b952bdffec9b656e96a3f13377c03be82092a9d7d1cb16a958c871e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/modules/res_sampler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/modules/res_sampler.py",
+      "bytes": 10408,
+      "sha256": "f29a11caf420bd9bdb6b2a94d062ebf052b010a702a7b0cdc0d3d6eaedf74bdc"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/networks/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/networks/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/networks/general_dit.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/networks/general_dit.py",
+      "bytes": 24997,
+      "sha256": "4e09c19e5ec5014afde8cb54ddd140f92e3de90384dfb84d3138b541841d017f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/networks/general_dit_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/networks/general_dit_multiview.py",
+      "bytes": 16906,
+      "sha256": "a7a79440646a5bc6c8df1641ecc1539379aa513431aa2859976b356a2004430d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/networks/general_dit_video_conditioned.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/networks/general_dit_video_conditioned.py",
+      "bytes": 9836,
+      "sha256": "0518a497984af997fb1e59991fd4dd473d149369e2d63c4905cdc8c3c84bbfd5"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/networks/general_dit_video_conditioned_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/networks/general_dit_video_conditioned_multiview.py",
+      "bytes": 4266,
+      "sha256": "f97ac73f71cce15e664675362e76e0c8e72f8186e832ef7709fe2ebaf3295890"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/prompt_upsampler/inference.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/prompt_upsampler/inference.py",
+      "bytes": 6239,
+      "sha256": "da727698078d6d3a4446c80a4bc0518113b25d29d3c11b4858455e8baea49e86"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/prompt_upsampler/text2world_prompt_upsampler_inference.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/prompt_upsampler/text2world_prompt_upsampler_inference.py",
+      "bytes": 5709,
+      "sha256": "a7f240c77b9889021a63247417acf896d4e0fb3e7b143e8845676bde40e62cd8"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/prompt_upsampler/video2world_prompt_upsampler_inference.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/prompt_upsampler/video2world_prompt_upsampler_inference.py",
+      "bytes": 5643,
+      "sha256": "7ce3481da450bcc28d2283077bb328b660b830bd7a35f850336356a968bcac46"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/conditioner.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/conditioner.py",
+      "bytes": 12116,
+      "sha256": "4fb3ddbf13e00736b9dfa0fa29aec76c11d4ea8ac2b002b8b543acbd996024e2"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/context_parallel.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/context_parallel.py",
+      "bytes": 4881,
+      "sha256": "cf9a25fc1f618c201cbb0f1ea64234fee868418fef2765c92b7bbeca78778e95"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/tensor_parallel.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/tensor_parallel.py",
+      "bytes": 3327,
+      "sha256": "5dd723d19e1a50f4285a36f54444253b2ccc5e597a69e694892eed7bbbd26873"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/train.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/train.py",
+      "bytes": 5158,
+      "sha256": "284a2e3e12f7051fa4cb20af8bd4da58b37dc58fc831ba7f9c8576f8cd2d974b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/trainer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/trainer.py",
+      "bytes": 1475,
+      "sha256": "72c896d7a1ac4e93c4547c361391ac9d07b5a2604dededd5992361393226e76a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/callbacks/every_n.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/callbacks/every_n.py",
+      "bytes": 3407,
+      "sha256": "8c543b3b72e8ff3ed39c82bfad5d508e3794920a64d159328019e6c1de74d87c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/callbacks/grad_clip.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/callbacks/grad_clip.py",
+      "bytes": 3673,
+      "sha256": "0edd8814ac4f657970d2a96ba07f4ec3628c6ca2c2628801c52308cc1f31266f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/callbacks/iter_speed.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/callbacks/iter_speed.py",
+      "bytes": 2833,
+      "sha256": "bdb0c2cda376d7b7d2b60e9b12c5aaaa9eabe268d642825532c2d6f1d17fd3e0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/callbacks/low_precision.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/callbacks/low_precision.py",
+      "bytes": 1607,
+      "sha256": "d4730029abb7f04fc5efc481f16ee81e2bd87cb97bc047d2eb5365ce3dd43044"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/config.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/config.py",
+      "bytes": 4063,
+      "sha256": "ff790a6d6bb106656f94e19f3d1e9de5d6a0b7313f3a297f0ed8166352eac8f5"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/config_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/config_multiview.py",
+      "bytes": 4119,
+      "sha256": "46538bd827f487f5f01aea255c6fa7c848ac975dcb3afa8a2e90a00ec63e96e7"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/base/ema.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/base/ema.py",
+      "bytes": 1183,
+      "sha256": "1804ecae0d62b067b07147b76ebfde32b658da8aef9c26e982c33b43d76a11bd"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/base/model.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/base/model.py",
+      "bytes": 2631,
+      "sha256": "1ae74ade324edb40c758da547c2d67edac07d57497447c4725bc7b61e2643ed9"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/base/optim.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/base/optim.py",
+      "bytes": 1468,
+      "sha256": "112d000ae8d30ed8a5ae57d5c84e8712b0c311544d0b98d862ab247d68b0de2f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/base/vae.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/base/vae.py",
+      "bytes": 1917,
+      "sha256": "69db5d8834d89a6dafe907b3711aa59152df373fc0e8b68d8e85c34934d1b85b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/text2world/experiment.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/text2world/experiment.py",
+      "bytes": 34487,
+      "sha256": "26098ed5d96e50261bcc509a62ad07c2ff6f570748a659c75592eec3f5529546"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/text2world/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/text2world/registry.py",
+      "bytes": 5436,
+      "sha256": "531fffb3acbe7eadd8ecfdca2c7d627f4137ef4a6885972e1c6c9105fbe75ae3"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/text2world_multiview/experiment.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/text2world_multiview/experiment.py",
+      "bytes": 6345,
+      "sha256": "a814061db288ab24075d06010dc7dfc2f8eb8dc859b29d03be632a5f07d7aa66"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/text2world_multiview/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/text2world_multiview/registry.py",
+      "bytes": 924,
+      "sha256": "a63a726eddee98c8ee0bc3e3c89780a5ed914a44d3195fbb1f73b77d25e4a3aa"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/video2world/experiment.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/video2world/experiment.py",
+      "bytes": 30181,
+      "sha256": "ca18e8fad9d57c2c65d4825b4861c1f9a99283ced001b43925685832d3da13d5"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/video2world/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/video2world/registry.py",
+      "bytes": 915,
+      "sha256": "d71e30746a4d4fd823ad920f455753a8f1df6952b484964dba8d16d5de25f83a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/video2world_action/experiment.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/video2world_action/experiment.py",
+      "bytes": 7505,
+      "sha256": "9cc3c2562679a595963001b0dcbaeb3c41cacb450f86f830993dbe5b33b4d7b4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/video2world_action/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/video2world_action/registry.py",
+      "bytes": 2856,
+      "sha256": "1d90493fe7a5191c7d6052cd33c795c9a86332ac2d3a612ad91be14da5af0a9a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/video2world_instruction/experiment.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/video2world_instruction/experiment.py",
+      "bytes": 7561,
+      "sha256": "e1b1260f91c9b4ec8d24491c5c31991d970136af9ec45e65009142da3bdd1ad8"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/video2world_instruction/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/video2world_instruction/registry.py",
+      "bytes": 927,
+      "sha256": "6a0f2aaf0a3bcf21f0aad30bd25b783a980f6982dc38ce9665b61d018529ffa6"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/video2world_multiview/experiment.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/video2world_multiview/experiment.py",
+      "bytes": 7087,
+      "sha256": "e0181907a7c2aa6a96044de7faed1305361d5c092023ee5e5f5f8dc5896cc57d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/video2world_multiview/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/video2world_multiview/registry.py",
+      "bytes": 925,
+      "sha256": "ef1e5be1a8a611ee33374741bcc7c232fca277ec4215e772a271aba75de7d3a2"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/world_interpolator/experiment.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/world_interpolator/experiment.py",
+      "bytes": 6929,
+      "sha256": "355cf537d383994e1d643654a887aa263cc69b43044b0df5f2291631bfb5aa83"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/config/world_interpolator/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/config/world_interpolator/registry.py",
+      "bytes": 922,
+      "sha256": "08a201b88cc6799763b962ff125041a44f27a7a23698986e475197e8b26138b9"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/datasets/dataset_3D.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/datasets/dataset_3D.py",
+      "bytes": 17457,
+      "sha256": "257c421c029a858806885eecba0842de9cf72b02e2f6bb9cb05b620da9356fa7"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/datasets/dataset_3D_binary.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/datasets/dataset_3D_binary.py",
+      "bytes": 6633,
+      "sha256": "d820894a5434be9d9212d200f6a7e695b5c2d4162cd1f90bc8db03586926b966"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/datasets/dataset_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/datasets/dataset_multiview.py",
+      "bytes": 9177,
+      "sha256": "65b2042a26668cf763ce7860fd0a3ee6ada923ab8fc94eed198068f77681d977"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/datasets/dataset_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/datasets/dataset_utils.py",
+      "bytes": 9058,
+      "sha256": "374566dda09eee97d286b22d66f6c5d9d1dbc68e934a8b73c82439c4b6fdda91"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/datasets/dataset_video.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/datasets/dataset_video.py",
+      "bytes": 8111,
+      "sha256": "3b4d5ded6fc5b1383b90772112c5e46fdff7ea7b1560fbe1d9b9fc66459da2c5"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/datasets/data_sources/item_dataset.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/datasets/data_sources/item_dataset.py",
+      "bytes": 779,
+      "sha256": "a4e668de771cd913ac9ece0c352d8f55780e8c9cfe9d949460eaf1d162fe5867"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/functional/loss.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/functional/loss.py",
+      "bytes": 6403,
+      "sha256": "85353d2ba1109b885a70c5e2b2d5c851ee43c7a41a4e5d6f06abfb9f6c6d56e3"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/functional/lr_scheduler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/functional/lr_scheduler.py",
+      "bytes": 7123,
+      "sha256": "254e9440def69c610af942cd5bbfc158030279116cf14a3211138d8744d6fd40"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/module/blocks.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/module/blocks.py",
+      "bytes": 44833,
+      "sha256": "5bf87ccf9c7fe76d29198c9a0959245261cee56952b02d38adf76cb30cf660c8"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/module/position_embedding.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/module/position_embedding.py",
+      "bytes": 37890,
+      "sha256": "833663a8d027a47c3f8075d678d1a4b888b5c7a1398589a30e61fc7541bfbe32"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/module/pretrained_vae.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/module/pretrained_vae.py",
+      "bytes": 32275,
+      "sha256": "61862a36eacef62debc5529d51dc1271d0229294e9efb885d7e8427cb46ebdf1"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/module/pretrained_vae_base.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/module/pretrained_vae_base.py",
+      "bytes": 15324,
+      "sha256": "cffbcd81531c70d16398670973c732580657c92287d40b509c3b716c1e2de28d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/modules/edm_sde.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/modules/edm_sde.py",
+      "bytes": 1626,
+      "sha256": "0e041976a2986d2bf2235e9d71bc586c16a29315c6a3372cb491be8ffb03c673"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/networks/general_dit.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/networks/general_dit.py",
+      "bytes": 45938,
+      "sha256": "d15e8464108beaddda419b793a1aa17eaf2eade0dc6f71c0fdd28de7cf119e79"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/networks/general_dit_action.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/networks/general_dit_action.py",
+      "bytes": 23538,
+      "sha256": "5254210cb0a490fac49eb0378a9ff44638d0ca840cbc6e378f6707d01ad872db"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/networks/general_dit_lvg.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/networks/general_dit_lvg.py",
+      "bytes": 12553,
+      "sha256": "394aa480c4c7c9822dae3aaaa7b9d10fe6733163f7db550e319092bfe65800ea"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/networks/general_dit_lvg_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/networks/general_dit_lvg_multiview.py",
+      "bytes": 4294,
+      "sha256": "22dbebb36c2b40e65dd7aa6d17a1b72a88d50795ba15678dc216ab49b9172b4e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/networks/general_dit_multiview.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/networks/general_dit_multiview.py",
+      "bytes": 20582,
+      "sha256": "9627410f1cc26d97be40fb69709c40be68966901b605ad9e0a503fb03026c949"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/utils/checkpointer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/utils/checkpointer.py",
+      "bytes": 11364,
+      "sha256": "65f9b0e765c36cf215ac196253849438d1308ae69c9c41bdfeab96db6c4e207f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/utils/fsdp_helper.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/utils/fsdp_helper.py",
+      "bytes": 6029,
+      "sha256": "4227228a0fb8ed928e590ec3f8fff9b9f9ca3f847c2284d6f3691e4b25104dba"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/utils/inference_long_video.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/utils/inference_long_video.py",
+      "bytes": 25096,
+      "sha256": "12dc8b8f5bdbb6c3ae38520f2b3ef5d21f6575023a0db445205a3b036306d4a9"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/utils/optim_instantiate.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/utils/optim_instantiate.py",
+      "bytes": 2602,
+      "sha256": "5dee78f597f7515d5c844a3110511625c7b27107beea9333d44bc0b4959b8540"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/utils/layer_control/peft_control_config_parser.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/utils/layer_control/peft_control_config_parser.py",
+      "bytes": 13801,
+      "sha256": "a1c1153ce68d22f9b5041fbe331a7220bdcb63e5076f9425cf8304c49029860f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/utils/peft/lora_attn.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/utils/peft/lora_attn.py",
+      "bytes": 10787,
+      "sha256": "1a78ab592a2debdd282ff64a0ccaf8af0e260bde861ef55deb87fedbe210fba7"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/utils/peft/lora_attn_test.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/utils/peft/lora_attn_test.py",
+      "bytes": 9838,
+      "sha256": "7153cf45e2e51e03aafa5dbde30ba19a6f8cf1cf4435be58b387fbb5f6c62858"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/utils/peft/lora_config.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/utils/peft/lora_config.py",
+      "bytes": 1598,
+      "sha256": "bb775b3ac124049b6bc2da6c60e3117a2bafac7d5b5f4343fc6456dfd092605d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/utils/peft/lora_net.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/utils/peft/lora_net.py",
+      "bytes": 4649,
+      "sha256": "bd5779435066cf447211f0c3a095d9ee040d7edf288e4494b5ec35e2f25ee7e3"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/training/utils/peft/peft.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/training/utils/peft/peft.py",
+      "bytes": 2888,
+      "sha256": "b00d886a923e3952c6d766bfce2f8663cb4f0e914e1086b9e14b338f30906993"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/diffusion/utils/customization/customization_manager.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/diffusion/utils/customization/customization_manager.py",
+      "bytes": 1317,
+      "sha256": "b3c7ebe7c0a9f66c9440fb54d20813f198f1e5d753361d1aa66fa440120f882f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/inference/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/inference/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/inference/image_cli.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/inference/image_cli.py",
+      "bytes": 5870,
+      "sha256": "52a159474a17f142b84ecfdc4c262f45c6a48dc3c161466ee4ef84c8b9f35b3d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/inference/image_lib.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/inference/image_lib.py",
+      "bytes": 4727,
+      "sha256": "ea22af8825eb0ba2140a32bd3e25c7e7e4965bbd01bbd0c2d8ed1bcdf31145be"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/inference/utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/inference/utils.py",
+      "bytes": 13467,
+      "sha256": "4797c0828dc02def7c1f0479141e81c7e8a758fb86b47713c9c2015ad71c0d46"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/inference/video_cli.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/inference/video_cli.py",
+      "bytes": 6489,
+      "sha256": "72db478d04847996f480be4dc2f58dcff436d905d9ed2d908ccde1dd6efbf397"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/inference/video_lib.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/inference/video_lib.py",
+      "bytes": 5932,
+      "sha256": "70aeb9bb5676e91923d347b3d5c8196511d4c80c754d66a6ca50b548cdaa0439"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/modules/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/modules/__init__.py",
+      "bytes": 1621,
+      "sha256": "5b95469150fe48db3e629ddd2f7462b8a5cf312c04f33a27d22fef16091b5a50"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/modules/distributions.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/modules/distributions.py",
+      "bytes": 1539,
+      "sha256": "f57b0433ac3ce50d14faa2b6e0bc360f32c3a4f19704e3fdfdc67ee741cc8c05"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/modules/layers2d.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/modules/layers2d.py",
+      "bytes": 11456,
+      "sha256": "1898d80b9ed99de91535d07d63e96801f4d1d7c5df0f59422f2e4327bd1b7949"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/modules/layers2d_test.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/modules/layers2d_test.py",
+      "bytes": 3777,
+      "sha256": "00c16aef0219238130512b24b4bbdf4342edf15fba3d07f047917ddf72c099fb"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/modules/layers3d.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/modules/layers3d.py",
+      "bytes": 33028,
+      "sha256": "bfba5b097f78ddbe7ff293270b5dfa37439d080852a96a4caa7548c49c11b2ef"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/modules/layers3d_test.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/modules/layers3d_test.py",
+      "bytes": 4485,
+      "sha256": "22bff87d82b7901608a9f783433782c1515442cbc36983689c7df556afffc57c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/modules/patching.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/modules/patching.py",
+      "bytes": 12916,
+      "sha256": "850d7836e5ddcda4c521f454a64f7ddc0df205e4df39ca88308297b4e4352edb"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/modules/quantizers.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/modules/quantizers.py",
+      "bytes": 19867,
+      "sha256": "ae532067e77a8cdab62ea50abf1cba5cec1bfd14ffb682df28e684147e738ddd"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/modules/utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/modules/utils.py",
+      "bytes": 3226,
+      "sha256": "1424347c4a1278fdda9ffcdae4aa7a76e64bacfca2374269f402e4316a1d1ff0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/networks/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/networks/__init__.py",
+      "bytes": 3110,
+      "sha256": "6a50f71a877bdc53f1c76767bdd507c7ec8d52f48ef2c942aaba999deab553a7"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/networks/configs.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/networks/configs.py",
+      "bytes": 6024,
+      "sha256": "a4b32adf14a1572581b02cf700c89ddb3b982394b02fe501e8df115f8b981a63"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/networks/continuous_image.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/networks/continuous_image.py",
+      "bytes": 3564,
+      "sha256": "f54514621ac788195aea8c877d5774b91c14f047118e79af422f32ee18a0a3a5"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/networks/continuous_video.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/networks/continuous_video.py",
+      "bytes": 3829,
+      "sha256": "8bc76f00ffee64134fba9f797d096c49b7937a6c2df9ff4a4265725c4fa50614"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/networks/discrete_image.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/networks/discrete_image.py",
+      "bytes": 5012,
+      "sha256": "270ad98627d207b6d5caa0538703e7db7639ba4dfc74e410af99c64995991dc0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/networks/discrete_video.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/networks/discrete_video.py",
+      "bytes": 5187,
+      "sha256": "59b2b6c11e914fdd389f63bdcb8e999d66be33608aa483ea3a105aaf3aeb9a6a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/callbacks.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/callbacks.py",
+      "bytes": 10628,
+      "sha256": "2ceb1bee1a71c747f5634b12115ab6a34787637475a4b1a5e82d76f23b204bd6"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/checkpointer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/checkpointer.py",
+      "bytes": 6781,
+      "sha256": "33d7dc077be77bca6a3f76edaf790abff57a7b3cef1f63f553c190d0b036760f"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/jit_cli.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/jit_cli.py",
+      "bytes": 6395,
+      "sha256": "ff102ceffdb44b8d01d31d653ed70832db008cd4a9dc33b29f421c192fcce147"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/metrics.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/metrics.py",
+      "bytes": 5730,
+      "sha256": "9e02230c5964960aa67751e0fb7e5f6614edb39c90d1398da702d83125592270"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/model.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/model.py",
+      "bytes": 8524,
+      "sha256": "1159d07b717f990ce82f83da1bf7f781ad77d1db2c4f9e521365f42d60ad915d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/train.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/train.py",
+      "bytes": 3065,
+      "sha256": "7e14f7a5e236927e2b7199221525b3a6b53653bb0a0f32aa327db2db722eda09"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/trainer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/trainer.py",
+      "bytes": 2917,
+      "sha256": "b94607a118675769379a5b237083063c11ffb5424f56c34989b53d07f6ba329c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/config.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/config.py",
+      "bytes": 2639,
+      "sha256": "cd6adf89f3b47d09b0366755ac675dc60d09573250549989580529221fe2a06c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/registry.py",
+      "bytes": 4750,
+      "sha256": "24fe234ba52abd6db770ecc6fb31f779ef34c25a8df09311d61599ba49c4817d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/base/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/base/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/base/callback.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/base/callback.py",
+      "bytes": 1885,
+      "sha256": "28e880c07b6a5a36cdbff9966b43a424b97c3af280c04322652b1ae2dfeb4bbd"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/base/checkpoint.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/base/checkpoint.py",
+      "bytes": 2183,
+      "sha256": "75073f8fa88d449e755d6b2cf11735d901619f731c65d6fc878b6a67df3b8ede"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/base/data.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/base/data.py",
+      "bytes": 2294,
+      "sha256": "382675cc46433bb66f804616bd3d1ca44221ff7dd495e05a25b8123d6766dbc8"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/base/loss.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/base/loss.py",
+      "bytes": 4476,
+      "sha256": "a8bae403cd97fb743eb89ab002a91046d74ecc0ca7400859dbdb99d792e2776b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/base/metric.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/base/metric.py",
+      "bytes": 1640,
+      "sha256": "83df65381127575ec275839d4422a4c2528ea43ad4ceca2cc9b06e946807cd78"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/base/mock_data.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/base/mock_data.py",
+      "bytes": 2900,
+      "sha256": "eb9d83cd54f42f02236a41862f78d9ad67a328a9f859719c57ac10c73b553b54"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/base/model.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/base/model.py",
+      "bytes": 1352,
+      "sha256": "cb7ea15d1559c549c15aadb6415c95d8e90da9a1b20ad126b3280461dc9c64f0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/base/net.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/base/net.py",
+      "bytes": 7403,
+      "sha256": "a9a7ef3f53d10352b2f4e15488c661eecd12b681fbb1ba72b0c45a655864bf8e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/base/optim.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/base/optim.py",
+      "bytes": 1971,
+      "sha256": "79615766fecdfa6073afc5deddecb517fee505d82e38fb42b4915f871149e303"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/experiments/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/experiments/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/experiments/basic.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/experiments/basic.py",
+      "bytes": 3339,
+      "sha256": "f15bd8af19e51205d5842473ac5b7f2e0256168ed56cbe6694288fa8909d5f14"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/experiments/cosmos_tokenize1.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/experiments/cosmos_tokenize1.py",
+      "bytes": 7833,
+      "sha256": "da938d1643fcc89068ef548ffe4e8cc95fd8ee03601f9e67a41b7384e71924c0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/configs/experiments/utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/configs/experiments/utils.py",
+      "bytes": 1526,
+      "sha256": "8efb1357c3ce9aa497e922d65908aa4e8fa696f9189ec8d337d640f24f02f4f4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/datasets/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/datasets/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/datasets/augmentation_provider.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/datasets/augmentation_provider.py",
+      "bytes": 3712,
+      "sha256": "de60ddf1d92a7b1f4b4cfb77e98c75ceccac28593e1dc9cc758a60fa7f6884f1"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/datasets/augmentors.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/datasets/augmentors.py",
+      "bytes": 21576,
+      "sha256": "a59629478526c7c876c8c1734921a999e3efd5e3e8f213e6b901a5057f5096b4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/datasets/dataset_provider.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/datasets/dataset_provider.py",
+      "bytes": 4532,
+      "sha256": "baf22bb5c49fb2c2c8b4462c61ad30d0687abc4bba12f480f9975a23c5b1297b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/datasets/mock_dataset.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/datasets/mock_dataset.py",
+      "bytes": 7306,
+      "sha256": "0619359699de5a21bfbd5bea524b487576b8f195694b67fa579635489daaa1ab"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/datasets/utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/datasets/utils.py",
+      "bytes": 6562,
+      "sha256": "098dfb9b352d7ea123674ab697314d9dcb30fe7878bd93964e15fc0b45abc1d1"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/datasets/video_dataset.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/datasets/video_dataset.py",
+      "bytes": 6557,
+      "sha256": "925234e6ab06016032c04edc2b71d4fb5a0d2c1787c1b6595238ba301bfc8a40"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/losses/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/losses/__init__.py",
+      "bytes": 1513,
+      "sha256": "555b34d23ae67ece8f1a660d9dad140ff1b65fa77bc299556d5f6c9350933802"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/losses/continuous.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/losses/continuous.py",
+      "bytes": 22906,
+      "sha256": "d5f268f9941eacd2c4779922daf9ffbc965271c66e2092e9d5705ce935da9d6e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/tokenizer/training/losses/lpips.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/tokenizer/training/losses/lpips.py",
+      "bytes": 7164,
+      "sha256": "0c058743c2d6a45f241de0be28a0be5407f279dd84297aa4880aa7c0861dd3ad"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/__init__.py",
+      "bytes": 693,
+      "sha256": "c5bf2715ec0d055ed63c9f053cb2dd49298f959cd37d21912960b4455786d77e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/base_world_generation_pipeline.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/base_world_generation_pipeline.py",
+      "bytes": 12895,
+      "sha256": "32835504f744983b707548cc04c1456ad4737b8e651831afdf81fb8333259947"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/callback.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/callback.py",
+      "bytes": 14837,
+      "sha256": "56cc60319fd04f2a45c0b178932d64ed8c47ea74bc7bdfeed84137badfcb9ccc"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/checkpointer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/checkpointer.py",
+      "bytes": 10751,
+      "sha256": "acff32c85a5778999528bd411c9922a10c4d6d83cfdc2541fe64d1b3c401b941"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/config.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/config.py",
+      "bytes": 11669,
+      "sha256": "0ce5244e2f522640030a530a2b1025b132524333c89d12e4caf4d783af6b140a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/config_helper.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/config_helper.py",
+      "bytes": 8134,
+      "sha256": "d67172699a2782e6a175a888c2b3cba1a4da3971204d98f7325ce33a923c8314"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/ddp_checkpointer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/ddp_checkpointer.py",
+      "bytes": 20518,
+      "sha256": "80202e26333379050a0877db032cad30aea1e0436047a8f539a792466b6e4094"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/device.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/device.py",
+      "bytes": 2606,
+      "sha256": "c0085f344673dd2a82a776307139a801c23f62f973f5009fdfd428084588b05d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/distributed.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/distributed.py",
+      "bytes": 17599,
+      "sha256": "cf42dbffd53d27699b8605fb3a3e67534869fe81cfbed510650f021cf3654dda"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/ema.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/ema.py",
+      "bytes": 15308,
+      "sha256": "175609c6d81bb90f12195a75e45569a98b38056e40532736473e470086893179"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/fsdp_checkpointer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/fsdp_checkpointer.py",
+      "bytes": 19094,
+      "sha256": "b5559b4ac837bf451cd8c248334970652cd56f3759151a4bea0598f049a02f3e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/fsdp_optim_fix.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/fsdp_optim_fix.py",
+      "bytes": 14953,
+      "sha256": "55023ec4de84dc8d5d3d88f70fd9be95d300c95ecdfc1fef524a1b0f09d3315c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/fused_adam.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/fused_adam.py",
+      "bytes": 17302,
+      "sha256": "15622232d5b7c288ef80128631f0a53d89ecee789b8f3ac320fa4dfbaff45587"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/io.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/io.py",
+      "bytes": 3090,
+      "sha256": "32bf1eee8731f37172e57718039e20a32adb2c0dfc339fe1f4457edf9a7439e6"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/log.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/log.py",
+      "bytes": 4651,
+      "sha256": "921a31a43a74c35f89331ff3088e78ab18368929e32866b48a80dbc2acccef57"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/misc.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/misc.py",
+      "bytes": 19940,
+      "sha256": "9a97dc34f6508ed89fa7b8184b89e06b24e98ea65ec94d9a5deecac51ad4d0e2"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/model.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/model.py",
+      "bytes": 5261,
+      "sha256": "3dc64430fea4365f58a83366fa9909ba826064a27c3ed8d7980d07e6013051e3"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/parallel_state_helper.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/parallel_state_helper.py",
+      "bytes": 955,
+      "sha256": "9b04a1abd31eebc159d80e8b7f3fdf860a34210fbc219fa83e6365d593bfa572"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/scheduler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/scheduler.py",
+      "bytes": 2670,
+      "sha256": "17b29e9b77213bd60cd04502e158a1f072f96e36939b40525ddc4ebdf353bc6c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/trainer.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/trainer.py",
+      "bytes": 15420,
+      "sha256": "6aa093cbf4a7c6cdee6fc478f457eca89977fe0902253d18eb278f6400c22388"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/validator.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/validator.py",
+      "bytes": 17083,
+      "sha256": "dffcdd2393c48acbf260a156695b18de2077eb5abd309bdb06286a9887826c70"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/callbacks/grad_clip.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/callbacks/grad_clip.py",
+      "bytes": 2657,
+      "sha256": "ff78ea286310e3a3cb85c5385cd2b92fc2fd8eb009b4f4a31e6e09cc42e7b9e0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/__init__.py",
+      "bytes": 679,
+      "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/easy_io.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/easy_io.py",
+      "bytes": 35744,
+      "sha256": "b8aa5c397615605a1760fe2f537c850cf8581c91d05046d86ea1c9a251c6afd2"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/file_client.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/file_client.py",
+      "bytes": 16483,
+      "sha256": "9451d784973654c33a9aa33b001bd8195bb9191d65f956d054c3a2c2a5daf6ca"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/backends/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/backends/__init__.py",
+      "bytes": 496,
+      "sha256": "d87441f25178d732dedcd8e08036e387d3a1e84a383cf564a8a13aae3a83dbf0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/backends/base_backend.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/backends/base_backend.py",
+      "bytes": 1754,
+      "sha256": "b3220cb88f274b3bc0253492a9dcd68b84d36a809e7074906edf717c9dbcbb40"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/backends/http_backend.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/backends/http_backend.py",
+      "bytes": 3073,
+      "sha256": "9715acb6504963d87ebc61bd3068537093e64b7357fdec7929fcddd8b5c823dd"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/backends/local_backend.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/backends/local_backend.py",
+      "bytes": 18457,
+      "sha256": "f32dc19b1ea9a745d5a47ff1a12f0f5158e9d4ec77ad2acdde59261a73d2a1f8"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/backends/registry_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/backends/registry_utils.py",
+      "bytes": 4621,
+      "sha256": "72326dd4736b20bc2ef90611891a7d5221581ba32e847feea176a6497ea46895"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/__init__.py",
+      "bytes": 1224,
+      "sha256": "4af5f7d832e1c25200b7663b8e1975c0dd81f6b3cfe8955d84e0d819950035cc"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/base.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/base.py",
+      "bytes": 1625,
+      "sha256": "bb13ebd90718592ddc70a83026bdd157939b445f1ea981c1284cb73c8b6eebee"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/csv_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/csv_handler.py",
+      "bytes": 1508,
+      "sha256": "5bb890013b1e3678f36e1ea497876c9e7eb7ec7217a9e5660c06f546272591d4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/gzip_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/gzip_handler.py",
+      "bytes": 1198,
+      "sha256": "7cade01add45e3c94a8b3b6d69ac39d9abf281f29ee44d9aaa36dc30f4934d3c"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/imageio_video_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/imageio_video_handler.py",
+      "bytes": 3195,
+      "sha256": "d6f5b68c710483a4a9e50df65da5bb2e04c88a80f8d7d54de3b61745607c6e8e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/json_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/json_handler.py",
+      "bytes": 1737,
+      "sha256": "56c078b82b2c572b6d1b2b7fb775363cd16e5c1d79549bd144fa3b0ca5a86abf"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/jsonl_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/jsonl_handler.py",
+      "bytes": 2873,
+      "sha256": "0567806b4deb58ad695907122db24f00a7b656ed4b3eb9c7ea021265a77763f4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/np_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/np_handler.py",
+      "bytes": 3063,
+      "sha256": "9e0a1f272ac780648c5d6f69a772d08b6827e5657b9ce4089bc1b20032225f4d"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/pandas_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/pandas_handler.py",
+      "bytes": 1155,
+      "sha256": "bf4c0240f355f609e3f5dad4c53874082903bb92330976f170a440f59320297e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/pickle_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/pickle_handler.py",
+      "bytes": 1508,
+      "sha256": "7e12f96a128d37003423f222d79d280fa93f65b834c51b1313a12ff9ff50eef7"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/pil_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/pil_handler.py",
+      "bytes": 3646,
+      "sha256": "412b84b7db447cc0aafea64deed17c5725699c9988c62b0b7fdc14c5a6bc5f22"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/registry_utils.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/registry_utils.py",
+      "bytes": 3436,
+      "sha256": "c8c06e4c519f6f76e76c7af1b311778f2cf762980718b63ce6af32b44ac66a8a"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/tarfile_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/tarfile_handler.py",
+      "bytes": 1461,
+      "sha256": "2eb4cc215db303ed272d32a6d7aea69abc78e3ca7e091ec66df184afa0b471b0"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/torch_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/torch_handler.py",
+      "bytes": 1134,
+      "sha256": "26f1e929da787883091106c0f2c00300b7b5b124bb4ab9be024cc0941953f3d4"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/torchjit_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/torchjit_handler.py",
+      "bytes": 1145,
+      "sha256": "af52897f03d90fb38c0c661637a2dc8899156c4b5f673020e04cb356119ddd73"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/txt_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/txt_handler.py",
+      "bytes": 1189,
+      "sha256": "54af8d0e6ca439b8f75255f4a8d7bf79d6472f507b9d16ff43c7613517975f3e"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/easy_io/handlers/yaml_handler.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/easy_io/handlers/yaml_handler.py",
+      "bytes": 1402,
+      "sha256": "21fbe2ef09ce8432a3294ec1902f6aff67b421bf22b9b0487be3349a2320cba5"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/env_parsers/cred_env_parser.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/env_parsers/cred_env_parser.py",
+      "bytes": 2747,
+      "sha256": "308ec8504db06ee11cc5fbecb40cf3ff9d2562d41361ac76b62a0113ecb17468"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/env_parsers/env_parser.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/env_parsers/env_parser.py",
+      "bytes": 4317,
+      "sha256": "c242a389910a07efb909ca9482408e09348b6f1a05d9c95eeb67ccaf0adcdc0b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/lazy_config/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/lazy_config/__init__.py",
+      "bytes": 2140,
+      "sha256": "109ab3f4637bcaffc0c1d646e8b7767a3f86d405067b4380fecf5b01450eaf1b"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/lazy_config/file_io.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/lazy_config/file_io.py",
+      "bytes": 1003,
+      "sha256": "5ebea16a181716ff94530ea6f04e0b60dbbd9fd763958138b591de3d324353a3"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/lazy_config/instantiate.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/lazy_config/instantiate.py",
+      "bytes": 4094,
+      "sha256": "051b4bdb63c909aaa3d3535959a364a63e6f4f6267736e20b14bc52bb4d3e9fc"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/lazy_config/lazy.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/lazy_config/lazy.py",
+      "bytes": 17653,
+      "sha256": "5ca8b9a546c2cbe13b8a9ddb959f6628ccb063f9c35c73d8938472cdcd0dbdf6"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/lazy_config/omegaconf_patch.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/lazy_config/omegaconf_patch.py",
+      "bytes": 2638,
+      "sha256": "22c1c26fa3d1a792482e888d0fc8eb409bb469eedb51cc4605a1ef2bc6d1a067"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/lazy_config/registry.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/lazy_config/registry.py",
+      "bytes": 2398,
+      "sha256": "5b792b6ee51c0dc051b729f0af0e4e78f1e9714627c363d9fabad2ce29625b30"
+    },
+    {
+      "path": "project/GEN3C/cosmos_predict1/utils/visualize/video.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/cosmos_predict1/utils/visualize/video.py",
+      "bytes": 3260,
+      "sha256": "4329e30149a9407d2d4d4a4e26239821da35a97466eddaf0d1ca053c6de99329"
+    },
+    {
+      "path": "project/GEN3C/datasets/README.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/datasets/README.md",
+      "bytes": 99,
+      "sha256": "056626e9f11f4d77446d9611e7feababe7b1669397e4e34edaa42533c5c0cac1"
+    },
+    {
+      "path": "project/GEN3C/scripts/check_video_links.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/check_video_links.py",
+      "bytes": 2217,
+      "sha256": "f2deeca4b45a5157fd994358725ceb82e4851a896480ad147b1f6dfe2810a48c"
+    },
+    {
+      "path": "project/GEN3C/scripts/download_autoregressive_checkpoints.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/download_autoregressive_checkpoints.py",
+      "bytes": 6665,
+      "sha256": "ba2fa8dc2866e69055f37083a913e6affee458d0d436ae11ea765ab68de09ebc"
+    },
+    {
+      "path": "project/GEN3C/scripts/download_diffusion_checkpoints.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/download_diffusion_checkpoints.py",
+      "bytes": 14139,
+      "sha256": "946b332b8272f1cde1f11b3b8533f06e54a3ee320f8ee957fb06fa4c4305cc20"
+    },
+    {
+      "path": "project/GEN3C/scripts/download_diffusion_example_data.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/download_diffusion_example_data.py",
+      "bytes": 4844,
+      "sha256": "8f0bba5980daed93ef89287c2b482086358fd047e5d1d105773c1bb9aa839c93"
+    },
+    {
+      "path": "project/GEN3C/scripts/download_gen3c_checkpoints.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/download_gen3c_checkpoints.py",
+      "bytes": 12582,
+      "sha256": "1ce3337c02a76b09c1779be124541af8012436fb91232920cfbfe8f68be4e778"
+    },
+    {
+      "path": "project/GEN3C/scripts/download_guardrail_checkpoints.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/download_guardrail_checkpoints.py",
+      "bytes": 2425,
+      "sha256": "f28f7f488d24d0bb561c17e3b9141e027ca4bf4c5fa72eb496c154ceb8cecfb5"
+    },
+    {
+      "path": "project/GEN3C/scripts/download_tokenizer_checkpoints.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/download_tokenizer_checkpoints.py",
+      "bytes": 6808,
+      "sha256": "2e7e2708f523ae32cc92b6a70a0c2a10f58b9478d5bce6d70c8d63ecd4378aee"
+    },
+    {
+      "path": "project/GEN3C/scripts/download_tokenizer_example_data.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/download_tokenizer_example_data.py",
+      "bytes": 4844,
+      "sha256": "c73eb09659646a282015e58c391373bde12cee26e17e87471e76ad77e0ae50cc"
+    },
+    {
+      "path": "project/GEN3C/scripts/format.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/format.sh",
+      "bytes": 1631,
+      "sha256": "879c042949d759b95680401d2b83b6adab268ad2e780fec613fc3b313a99e487"
+    },
+    {
+      "path": "project/GEN3C/scripts/get_t5_embeddings.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/get_t5_embeddings.py",
+      "bytes": 4622,
+      "sha256": "111e5525b46d217844fd1b72b6363cc3427943210575911b62b5d5ca58bc066d"
+    },
+    {
+      "path": "project/GEN3C/scripts/get_t5_embeddings_from_bridge.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/get_t5_embeddings_from_bridge.py",
+      "bytes": 4924,
+      "sha256": "a3a92d5834ddc1ee721d85cfda948a60b2e3961c1812d014d44a9de0bee4adc0"
+    },
+    {
+      "path": "project/GEN3C/scripts/get_t5_embeddings_from_cosmos_nemo_assets.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/get_t5_embeddings_from_cosmos_nemo_assets.py",
+      "bytes": 5257,
+      "sha256": "f455e0158fe3bd0a1977d27714ac28a0d42614d0999659339d819c0127f08ac0"
+    },
+    {
+      "path": "project/GEN3C/scripts/get_t5_embeddings_from_waymo.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/get_t5_embeddings_from_waymo.py",
+      "bytes": 6612,
+      "sha256": "5933325dd466ba38d6e8a6f05d49c5001ddd119307d7f98defda40e26aaef3da"
+    },
+    {
+      "path": "project/GEN3C/scripts/ip_header.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/ip_header.py",
+      "bytes": 5517,
+      "sha256": "54827e5b888536226113285a7398e207019556fd4a04c81ed686db04ed794a21"
+    },
+    {
+      "path": "project/GEN3C/scripts/merge_autoregressive_tp_checkpoints.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/merge_autoregressive_tp_checkpoints.py",
+      "bytes": 3348,
+      "sha256": "4a1a7d719aa47cc19541fdac5f4b02166724aec427fff32ff374ee7372940600"
+    },
+    {
+      "path": "project/GEN3C/scripts/shard_autoregressive_base_checkpoints.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/shard_autoregressive_base_checkpoints.py",
+      "bytes": 3197,
+      "sha256": "86efd6a333d1cd0080827e88985d984ad3cdb2f212a5442f7cbc56d2dc2fc83a"
+    },
+    {
+      "path": "project/GEN3C/scripts/test_environment.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C/scripts/test_environment.py",
+      "bytes": 2303,
+      "sha256": "1534f534a1fca3a35ae3161c8f40d24f06eaf6a98071a2458b9ac7e2016a1fdb"
+    },
+    {
+      "path": "project/configs/calibration/bench2drive_10hz_sequence0151_calibration.json",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/configs/calibration/bench2drive_10hz_sequence0151_calibration.json",
+      "bytes": 737,
+      "sha256": "97cb1b52347546a31b11e1983df39f456ebf4d2db2de5d1bd893d15fc99d90a0"
+    },
+    {
+      "path": "project/configs/calibration/bench2drive_20260812_calibration_trial.json",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/configs/calibration/bench2drive_20260812_calibration_trial.json",
+      "bytes": 699,
+      "sha256": "e7cc0c3c80d9feaf7ca807bc78df1704399a2868b2c35febb96b73aa9d60652b"
+    },
+    {
+      "path": "project/configs/calibration/bench2drive_approximate_calibration.json",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/configs/calibration/bench2drive_approximate_calibration.json",
+      "bytes": 426,
+      "sha256": "4dbe7f8830d041e59333ea424bc401be76fccde5cefab0de27a411dc2d5493f7"
+    },
+    {
+      "path": "project/configs/calibration/bench2drive_measured_calibration.template.json",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/configs/calibration/bench2drive_measured_calibration.template.json",
+      "bytes": 425,
+      "sha256": "db9f433c8118ec30871c3f66355724694b3a0764c4197774e9201370e233a691"
+    },
+    {
+      "path": "project/configs/calibration/multicar_20261020_calibration.json",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/configs/calibration/multicar_20261020_calibration.json",
+      "bytes": 730,
+      "sha256": "428b8761f76197da1fb7a746bc5ca07f670e5f6537b7526eaa9a1beb2878f91f"
+    },
+    {
+      "path": "project/docs/PROJECT_STRUCTURE.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/docs/PROJECT_STRUCTURE.md",
+      "bytes": 1048,
+      "sha256": "4dbdfb4eb85827a38c0b07bb23ca4f1b7a584389260950b43cf07cd82720b145"
+    },
+    {
+      "path": "project/docs/index.html",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/docs/index.html",
+      "bytes": 17648,
+      "sha256": "52865c1fb9e54e968c53dd5288d41be6736e86df6aab9b74b5dd9b59253b0c1b"
+    },
+    {
+      "path": "project/docs/design/ONLINE_WARP_REFINER.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/docs/design/ONLINE_WARP_REFINER.md",
+      "bytes": 6905,
+      "sha256": "f5d20a9b1b7bc6720f1d22480bf7e55d25fc1a7cd672a121654e30a2ea64382b"
+    },
+    {
+      "path": "project/docs/experiments/BENCH2DRIVE_20260924_H200_TRAINING_SUMMARY.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/docs/experiments/BENCH2DRIVE_20260924_H200_TRAINING_SUMMARY.md",
+      "bytes": 36639,
+      "sha256": "eddd5babbafcb321d4f24d2b02749244d64977f7dd8601d957d323a8db4a980a"
+    },
+    {
+      "path": "project/docs/experiments/SEQUENCE_0016_EXPERIMENTS.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/docs/experiments/SEQUENCE_0016_EXPERIMENTS.md",
+      "bytes": 9403,
+      "sha256": "7451f06cf2533d7b8f547cc8db7ea4697336bd12ec68cb3108cdf92ef5e5b7e5"
+    },
+    {
+      "path": "project/docs/guides/CALIBRATION_GUIDE.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/docs/guides/CALIBRATION_GUIDE.md",
+      "bytes": 5186,
+      "sha256": "45dd266e6d585474687b2abcc5b7dae4f29b57f2903bbba1e531d174402e8f1d"
+    },
+    {
+      "path": "project/docs/guides/COMMAND_LINE_RUN_GUIDE.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/docs/guides/COMMAND_LINE_RUN_GUIDE.md",
+      "bytes": 17707,
+      "sha256": "daa4b3784a780019805d6b9ea6ac7ab204732180ee97dd9051ecbea3519858fd"
+    },
+    {
+      "path": "project/docs/guides/CURRENT_TRAINING_DETAILS.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/docs/guides/CURRENT_TRAINING_DETAILS.md",
+      "bytes": 17693,
+      "sha256": "ca1e385dfd0741e3281ed8fe237b4cc2026029770accf1880942c3a570c38a00"
+    },
+    {
+      "path": "project/docs/guides/MULTICAR_20261020_H100_TRAINING.md",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/docs/guides/MULTICAR_20261020_H100_TRAINING.md",
+      "bytes": 9738,
+      "sha256": "1ddacf4f9d53e2cb08a07656992a6e1071a4792cdb0fbee6eef894179c1e94a3"
+    },
+    {
+      "path": "project/multimodal_nvs/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/__init__.py",
+      "bytes": 163,
+      "sha256": "c903335b898b69bef0527ffe007bc420e81665bc9853fede7b9586800377275b"
+    },
+    {
+      "path": "project/multimodal_nvs/conditioning/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/conditioning/__init__.py",
+      "bytes": 312,
+      "sha256": "bafbd40a22ddbc4b35aa1b6dfee1eab2ccdfeb3e9119c352fd85691ffbf06c62"
+    },
+    {
+      "path": "project/multimodal_nvs/conditioning/rgb_lidar.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/conditioning/rgb_lidar.py",
+      "bytes": 10209,
+      "sha256": "ab6cd308405631ae2460647621ccb117dc2c792b339c0b29ea148c0c166dcfcb"
+    },
+    {
+      "path": "project/multimodal_nvs/data/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/data/__init__.py",
+      "bytes": 37,
+      "sha256": "b51ac8c7e79ef153c3194c96ed033d66dc17efd46f14af898ead2ebbf7c6b349"
+    },
+    {
+      "path": "project/multimodal_nvs/data/extract_multicar_archive.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/data/extract_multicar_archive.py",
+      "bytes": 8376,
+      "sha256": "940053459d08e24aad6bb31b2bb9be3d736ea1edecf0c4c44cff532068b8c700"
+    },
+    {
+      "path": "project/multimodal_nvs/data/prepare_bench2drive_sequence.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/data/prepare_bench2drive_sequence.py",
+      "bytes": 18055,
+      "sha256": "8bf8c4a4f8da445f3acf4ffd65bbda5ae6c430559cee54743bf2e9afeed0f316"
+    },
+    {
+      "path": "project/multimodal_nvs/data/prepare_lidar_depths.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/data/prepare_lidar_depths.py",
+      "bytes": 2974,
+      "sha256": "0a314069be59ae9c24bf6bc7ee3b5f7da8f6c04d339b05e57134c2ba6e17918b"
+    },
+    {
+      "path": "project/multimodal_nvs/data/prepare_nuscenes_cam_front.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/data/prepare_nuscenes_cam_front.py",
+      "bytes": 6733,
+      "sha256": "b5268b45789ea5c0ecde1be27d0d194721845270571a9a3cab49ce354d573f8c"
+    },
+    {
+      "path": "project/multimodal_nvs/evaluation/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/evaluation/__init__.py",
+      "bytes": 59,
+      "sha256": "b7a1237d29379766792229d696f917d74090ec3233724a38953412e05b2c1686"
+    },
+    {
+      "path": "project/multimodal_nvs/evaluation/make_real10hz_validation_reference.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/evaluation/make_real10hz_validation_reference.py",
+      "bytes": 5594,
+      "sha256": "c4611ddf7f82d1d61411886f02ed60fa8aa514347401e2e4baca593a46c47b2e"
+    },
+    {
+      "path": "project/multimodal_nvs/evaluation/make_sequence_0016_validation_reference.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/evaluation/make_sequence_0016_validation_reference.py",
+      "bytes": 15892,
+      "sha256": "eff2d9eef15390d42c173c77be68e801b9ece061d7001bb1f09e40be7ef65dce"
+    },
+    {
+      "path": "project/multimodal_nvs/evaluation/make_validation_reference.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/evaluation/make_validation_reference.py",
+      "bytes": 220,
+      "sha256": "b18e108cba61b3e630c431531865166e36476cac536ca91fac6f47d706b29a8c"
+    },
+    {
+      "path": "project/multimodal_nvs/evaluation/select_motion_clip.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/evaluation/select_motion_clip.py",
+      "bytes": 5196,
+      "sha256": "51e8805eac29c6d4f9e8ead4738530787080db49e60e5280f8908a82e01c938f"
+    },
+    {
+      "path": "project/multimodal_nvs/evaluation/summarize_nvs_latency.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/evaluation/summarize_nvs_latency.py",
+      "bytes": 2686,
+      "sha256": "91ee039212bc1df2680edc7024117fe9349c4956f118058e3af7f13cd0396913"
+    },
+    {
+      "path": "project/multimodal_nvs/inference/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/inference/__init__.py",
+      "bytes": 45,
+      "sha256": "7a7def863bf9e68d65cae03a66fc65a0b883bf519d9964180956cb7e1eef479d"
+    },
+    {
+      "path": "project/multimodal_nvs/inference/run_online_lidar_rgb_nvs.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/inference/run_online_lidar_rgb_nvs.py",
+      "bytes": 36973,
+      "sha256": "8bea7ae5bc570567d4a23df7abd8ad1e32cfa90a9dd730f623a1f062a1ba23b1"
+    },
+    {
+      "path": "project/multimodal_nvs/refinement/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/refinement/__init__.py",
+      "bytes": 52,
+      "sha256": "27d7993cf0d86ba43ff67c0e475ce24b795320972bcf9cf624cc50a866055294"
+    },
+    {
+      "path": "project/multimodal_nvs/refinement/online_warp_refiner.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/refinement/online_warp_refiner.py",
+      "bytes": 20505,
+      "sha256": "f06265f442dad465c6476ad3f9bcfa198ccba42c9d57fda2e590c45fc16edfe3"
+    },
+    {
+      "path": "project/multimodal_nvs/refinement/run_online_warp_refiner.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/refinement/run_online_warp_refiner.py",
+      "bytes": 14942,
+      "sha256": "4b3a6452031e04021f4a41628eac9595eb4c7af199e3c6081f0ebeb09f491d44"
+    },
+    {
+      "path": "project/multimodal_nvs/training/__init__.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/training/__init__.py",
+      "bytes": 37,
+      "sha256": "be93f42d8c7ec8ebdd39df01b740d483fc2170f2bb9150551366f6de914ea0b9"
+    },
+    {
+      "path": "project/multimodal_nvs/training/train_gen3c_full.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/training/train_gen3c_full.py",
+      "bytes": 15508,
+      "sha256": "562a8ff54330f4234f849d6100d3e092cf09bbff8f1769b5a4e01491969d3abb"
+    },
+    {
+      "path": "project/multimodal_nvs/training/train_gen3c_lora.py",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/multimodal_nvs/training/train_gen3c_lora.py",
+      "bytes": 47933,
+      "sha256": "8d8b9fb57b1378af177c45e8141e5fb393aa10d95210c9b67c62e96b1fd8fb45"
+    },
+    {
+      "path": "project/scripts/eval/validate_bench2drive_ckpt_video_h200.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/scripts/eval/validate_bench2drive_ckpt_video_h200.sh",
+      "bytes": 7485,
+      "sha256": "a2dc1aeea4aa8b74b39e2846e45f4d91278f614bbce36444be74c6ebe98cba77"
+    },
+    {
+      "path": "project/scripts/eval/validate_multicar_20261020_motion_clip_h100.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/scripts/eval/validate_multicar_20261020_motion_clip_h100.sh",
+      "bytes": 10173,
+      "sha256": "671172acef2ab7a836a0d03f51fe71aff98f41a33dc36a2d377a07ea440b2fa1"
+    },
+    {
+      "path": "project/scripts/eval/validate_multicar_sequence_0004_late_clip_h100.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/scripts/eval/validate_multicar_sequence_0004_late_clip_h100.sh",
+      "bytes": 1180,
+      "sha256": "0c2f54b0b94eac1a325ffdd93d730bd30425fcbc367ad143e6f4558b835cf9af"
+    },
+    {
+      "path": "project/scripts/eval/validate_sequence_0016_overfit_h200.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/scripts/eval/validate_sequence_0016_overfit_h200.sh",
+      "bytes": 975,
+      "sha256": "fc5dfe85d8b480d2f05109d12f92960083be950e18e67ad22d37c57c8b72db50"
+    },
+    {
+      "path": "project/scripts/eval/validate_sequence_0026_overfit_h200.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/scripts/eval/validate_sequence_0026_overfit_h200.sh",
+      "bytes": 4544,
+      "sha256": "a7816c555a5132c06a7de4eb30deb97a181d2114da8adebb7259b8206963dec4"
+    },
+    {
+      "path": "project/scripts/eval/validate_sequence_0151_10hz_overfit_h200.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/scripts/eval/validate_sequence_0151_10hz_overfit_h200.sh",
+      "bytes": 6297,
+      "sha256": "2462c20eeb088f3af71d8752f017c2c782d4d4ab79a8c10c11c198fb8f03ad84"
+    },
+    {
+      "path": "project/scripts/train/train_bench2drive_20260924_h200.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/scripts/train/train_bench2drive_20260924_h200.sh",
+      "bytes": 6811,
+      "sha256": "468dd32561eb24772be1b30f3524cb88398790de465a60bbf552794433a932ff"
+    },
+    {
+      "path": "project/scripts/train/train_multicar_20261020_real10hz_h100.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/scripts/train/train_multicar_20261020_real10hz_h100.sh",
+      "bytes": 8895,
+      "sha256": "8fc8c699b432ecc9dbe1b058251c9a72cae51c4ea55578869543f1990b24dc60"
+    },
+    {
+      "path": "project/scripts/train/train_multicar_sequence_0004_real10hz_h100.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/scripts/train/train_multicar_sequence_0004_real10hz_h100.sh",
+      "bytes": 7537,
+      "sha256": "18882734fd761ac3400dd72063924da11445476cd75d3b52a2d8030cfb1576ea"
+    },
+    {
+      "path": "project/scripts/train/train_sequence_0151_10hz_r32_overfit_h200.sh",
+      "source": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/scripts/train/train_sequence_0151_10hz_r32_overfit_h200.sh",
+      "bytes": 6888,
+      "sha256": "63d1c4f938054cd7fc6c386e391568ce41ff2287a98ead1faa8ba522a1d5414a"
+    },
+    {
+      "path": "experiment/control/prepare_dataset.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/prepare_dataset.py",
+      "bytes": 13218,
+      "sha256": "61ea2ba2d9c5c471ddffc0e3e35e855c8d972cc045eaadfe67f56fabe5510a62"
+    },
+    {
+      "path": "experiment/control/prepare_depth.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/prepare_depth.py",
+      "bytes": 2437,
+      "sha256": "49d1811ecf5f89d122be7363e72c1ff83b823e171e606d446a01d9d130ef58de"
+    },
+    {
+      "path": "experiment/control/audit_pose_quality.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/audit_pose_quality.py",
+      "bytes": 2493,
+      "sha256": "0a08f9f5eec4aa554eae982789ed385c5e9bee2535a033eaa7b5083f1f420f06"
+    },
+    {
+      "path": "experiment/control/apply_pose_quality_revision.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/apply_pose_quality_revision.py",
+      "bytes": 5390,
+      "sha256": "f0bdd3029207efd893cf2334a19c725a59c088d2080fa4a84d01dae981a2754a"
+    },
+    {
+      "path": "experiment/control/train_lora.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/train_lora.py",
+      "bytes": 1584,
+      "sha256": "db8a0f730c7d8cbc313d7257d8909cab6e8b8b2091333f3b0002636dcb8f88d7"
+    },
+    {
+      "path": "experiment/control/train_lora_core.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/train_lora_core.py",
+      "bytes": 48155,
+      "sha256": "0a13c90abae90db2cafe39e47acfa7a28caea7107d112cf7cbf39c0bccdd0f12"
+    },
+    {
+      "path": "experiment/control/train_full.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/train_full.py",
+      "bytes": 15980,
+      "sha256": "f5f45f4223481d58d6f5ee35ca6fa7c5a07522c91909991bda87961d8507fcd5"
+    },
+    {
+      "path": "experiment/control/workflow.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/workflow.py",
+      "bytes": 11352,
+      "sha256": "f80fd221785376c6a10840623fdba63b31e34ac27106cb4c3b29c460b7aeff5c"
+    },
+    {
+      "path": "experiment/control/evaluate.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/evaluate.py",
+      "bytes": 7740,
+      "sha256": "99df39f7fd99904247f2fa4359dda335b7855d04968ad523ec818cbda1a379b1"
+    },
+    {
+      "path": "experiment/control/evaluate_metrics.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/evaluate_metrics.py",
+      "bytes": 3976,
+      "sha256": "81e76143ce4b8ee20c90deb335035d87b62fb5c71e8572135c1e92e958ae670a"
+    },
+    {
+      "path": "experiment/control/gpu_preflight.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/gpu_preflight.py",
+      "bytes": 3879,
+      "sha256": "488e626a89a0ef66725ee47e720b501ade5f12df0c2408de27d86e4e6a621de0"
+    },
+    {
+      "path": "experiment/control/pilot_generate.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/pilot_generate.py",
+      "bytes": 2416,
+      "sha256": "bf2537bacb690d4ff90989d955b66a81d04a99d1ba69cd654e832990491f1673"
+    },
+    {
+      "path": "experiment/control/download_dataset.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/download_dataset.py",
+      "bytes": 2519,
+      "sha256": "3b9d9db2257ff5d48771ade0a286a494351a01724b7fb7fe02c811d5020e3c71"
+    },
+    {
+      "path": "experiment/control/download_dataset_v3.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/download_dataset_v3.py",
+      "bytes": 1891,
+      "sha256": "f24b31550ce6e98bd26469ceae87145b82c94aee3407e9def45904195a767f04"
+    },
+    {
+      "path": "experiment/control/preview_metadata.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/preview_metadata.py",
+      "bytes": 2446,
+      "sha256": "cde6e0722c985b7cef8dd822c983904b3f999097240bcda73dd678165715b739"
+    },
+    {
+      "path": "experiment/control/extract_pilot.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/extract_pilot.py",
+      "bytes": 1848,
+      "sha256": "0aba66f23cb01a562aa353f0b85cd1770ed6d761e054f588b844d0642b52f582"
+    },
+    {
+      "path": "experiment/control/continuation/train_full_continuous.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/continuation/train_full_continuous.py",
+      "bytes": 19038,
+      "sha256": "b98e7bd9cf3b713067d38e3a5a48ffc8e57b2fedc2381ccaab6c0a0cd0a5690b"
+    },
+    {
+      "path": "experiment/control/continuation/continuation_policy.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/continuation/continuation_policy.py",
+      "bytes": 2731,
+      "sha256": "effd70dbd4ac0bed54c634da3b46b670c64439b850cbf1e66cb37c291bdb0a4a"
+    },
+    {
+      "path": "experiment/control/continuation/run_continuation.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/continuation/run_continuation.py",
+      "bytes": 5452,
+      "sha256": "d082ce7a797ee71fdcb2035c485c9d0dea819c8661c00d1836cbb540c8f8d19f"
+    },
+    {
+      "path": "experiment/control/continuation/run_resumed_1805.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/continuation/run_resumed_1805.py",
+      "bytes": 6097,
+      "sha256": "e22ff151213cd22786a803fc6b34eaab013dd72e5a73fd9f4e6723e1ef682342"
+    },
+    {
+      "path": "experiment/control/continuation/evaluate_checkpoint.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/continuation/evaluate_checkpoint.py",
+      "bytes": 8202,
+      "sha256": "673981054befe3dbada95831fd5852433e1734f518144a15dd777e230eaf78e7"
+    },
+    {
+      "path": "experiment/control/continuation/evaluate_training.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/continuation/evaluate_training.py",
+      "bytes": 7962,
+      "sha256": "461d4219d807c54f895b9c60d8b4d37d61e315924850522fe0a7e862dd6807b1"
+    },
+    {
+      "path": "experiment/control/continuation/score_continuation.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/continuation/score_continuation.py",
+      "bytes": 3877,
+      "sha256": "8464644209b4e30ffb17dd41512b5a183c1b1140c113191ee05e7d79b4e47054"
+    },
+    {
+      "path": "experiment/control/continuation/score_training.py",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/continuation/score_training.py",
+      "bytes": 4870,
+      "sha256": "f53ee86e7228593635fb3c8ce6d5a3a1724a3c6bc639bd5a4409a7b323f568b2"
+    },
+    {
+      "path": "experiment/control/continuation/implementation-manifest.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/continuation/implementation-manifest.json",
+      "bytes": 615,
+      "sha256": "8a587fd0f6c89d921b28e27e7a202ef25673f826d19b43438c1f7bd74c5ccd5a"
+    },
+    {
+      "path": "experiment/control/continuation/resume1805-implementation-manifest.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/control/continuation/resume1805-implementation-manifest.json",
+      "bytes": 661,
+      "sha256": "d9fe5ce113d668303bede973c5f312f68ae6e7869c79b1d6acd98c62a5c3bb27"
+    },
+    {
+      "path": "experiment/metadata/dataset_manifest.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/dataset_manifest.json",
+      "bytes": 201560,
+      "sha256": "572ea17863feab16b0a865d36e6687e5fafeb2a8459d6c75f2150f5bf2be3e63"
+    },
+    {
+      "path": "experiment/metadata/implementation-manifest.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/implementation-manifest.json",
+      "bytes": 1883,
+      "sha256": "2b5fca0565d04b2e4abf21acc3a8fb672f715ddf68cda09934c69a272681c3a3"
+    },
+    {
+      "path": "experiment/metadata/training-request.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/training-request.json",
+      "bytes": 1704,
+      "sha256": "b313b1894d3308a1ed5670b059c39e567def26175f034e4776ad9658c6abeb46"
+    },
+    {
+      "path": "experiment/metadata/pose-quality-revision.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/pose-quality-revision.json",
+      "bytes": 1054,
+      "sha256": "70929eeff03bfc6443336670f42fd80e2a07ff83506b5a75ddfa108b35a7c843"
+    },
+    {
+      "path": "experiment/metadata/lora-batch-selection.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/lora-batch-selection.json",
+      "bytes": 442,
+      "sha256": "638bbde89c65309c620345008c19028ffecf77a5ed79fb8be50b6c83e7bb4dbf"
+    },
+    {
+      "path": "experiment/metadata/full-batch-selection.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full-batch-selection.json",
+      "bytes": 500,
+      "sha256": "e90be261d750f33cf8732a50ad55071b5b38428a37bd3a8b021dd3826422bb4a"
+    },
+    {
+      "path": "experiment/metadata/lora/training_summary.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/lora/training_summary.json",
+      "bytes": 661,
+      "sha256": "8de38357a8524399c6cffadcdc0f55b43a7ed7c36eec406f890703329cb2015b"
+    },
+    {
+      "path": "experiment/metadata/full/training_summary.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full/training_summary.json",
+      "bytes": 869,
+      "sha256": "2416ebc72700d63ba44a18e8939bcc9c11062ceb018da0247e4aa821eab1f58d"
+    },
+    {
+      "path": "experiment/metadata/full_continued_20261106_until_reclaimed/run_config.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/run_config.json",
+      "bytes": 13837,
+      "sha256": "99e830496835030db615a61e91b0a989c2a00f18f55e9e08a7452b561549c429"
+    },
+    {
+      "path": "experiment/metadata/full_continued_20261106_until_reclaimed/resume-verification.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/resume-verification.json",
+      "bytes": 798,
+      "sha256": "515a50c6e3f39be1f9351cb550b5e9d5dcfbf385cd0fe8e5d415959dacaabaa3"
+    },
+    {
+      "path": "experiment/metadata/full_continued_20261106_until_reclaimed/best_checkpoint.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/best_checkpoint.json",
+      "bytes": 231,
+      "sha256": "6f8883c76d3422833bcdd6f322206f8c71e3da8b80fad113edef8f4d0dd02c37"
+    },
+    {
+      "path": "experiment/metadata/full_continued_20261106_until_reclaimed/supervisor-status.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/supervisor-status.json",
+      "bytes": 311,
+      "sha256": "5c739a68042d1db73db20397f4feea77f5a6890b9f12d82a3defcefb3de25782"
+    },
+    {
+      "path": "experiment/metadata/full_continued_20261106_until_reclaimed/status.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/status.json",
+      "bytes": 421,
+      "sha256": "32ddd3181d114230c0cdd7e2d8393d81d8d7056606496caeceab87aa211eb980"
+    },
+    {
+      "path": "experiment/metadata/full_continued_20261106_until_reclaimed/checkpoints/step_000175/complete.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/checkpoints/step_000175/complete.json",
+      "bytes": 1566,
+      "sha256": "beba888b5ab9bc49b1f271c1d92ab06d057b274f65d439e1bc0fb9397664b6a6"
+    },
+    {
+      "path": "experiment/metadata/full_continued_20261106_until_reclaimed/checkpoints/step_001805/complete.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/checkpoints/step_001805/complete.json",
+      "bytes": 1568,
+      "sha256": "97f696a6b6304e3b8d8a2b78ef09a6bca8d61006f4f6c1f308fabf64f1170753"
+    },
+    {
+      "path": "experiment/metadata/train_evaluation/evaluation-plan.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/train_evaluation/evaluation-plan.json",
+      "bytes": 1988,
+      "sha256": "eb87fda34f0fa92d514c1ddd0d3e2b8ce3a9fe33366fa1ea16007a381edfe497"
+    },
+    {
+      "path": "experiment/metadata/evaluation/base/evaluation-plan.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/evaluation/base/evaluation-plan.json",
+      "bytes": 1904,
+      "sha256": "8e47e720ab258ee41b74207494ad513f1ccdef6ed310d725d5edfdcb734ab997"
+    },
+    {
+      "path": "environment/pip-freeze.txt",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/envs/pip-freeze.txt",
+      "bytes": 4715,
+      "sha256": "fe0e6a1ef14f2a9fa42ac30b8c382adcd7866da38996be84ae5776103fc0cd3b"
+    },
+    {
+      "path": "environment/environment.json",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/envs/environment.json",
+      "bytes": 458,
+      "sha256": "a803e19e5a70a27de52ced3215e83e2bb119fc42ca8502a118b2dea081f9d2ec"
+    },
+    {
+      "path": "environment/cuda-stack-constraints.txt",
+      "source": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/envs/cuda-stack-constraints.txt",
+      "bytes": 504,
+      "sha256": "78fa056d62cc48f2537a21a856d8c2bc9d0f489d5fccbcfb567269c1fe01556c"
+    }
+  ],
+  "missing_remote": [
+    "experiment/control/continuation/test_continuation_policy.py"
+  ],
+  "git": [
+    {
+      "path": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs",
+      "head": "c6bb3af0ebe18236a9748cda63ab40c4976f33e5",
+      "tracked_changes": [
+        " M GEN3C/cosmos_predict1/diffusion/inference/inference_utils.py",
+        " M multimodal_nvs/training/train_gen3c_lora.py",
+        " M scripts/train/train_multicar_sequence_0004_real10hz_h100.sh"
+      ]
+    },
+    {
+      "path": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/GEN3C",
+      "head": "c6bb3af0ebe18236a9748cda63ab40c4976f33e5",
+      "tracked_changes": [
+        " M GEN3C/cosmos_predict1/diffusion/inference/inference_utils.py",
+        " M multimodal_nvs/training/train_gen3c_lora.py",
+        " M scripts/train/train_multicar_sequence_0004_real10hz_h100.sh"
+      ]
+    },
+    {
+      "path": "/inspire/hdd/project/roboticsystem2/ky26063/mmnvs/Depth-Estimation/Depth-Anything-V2",
+      "head": "c6bb3af0ebe18236a9748cda63ab40c4976f33e5",
+      "tracked_changes": [
+        " M GEN3C/cosmos_predict1/diffusion/inference/inference_utils.py",
+        " M multimodal_nvs/training/train_gen3c_lora.py",
+        " M scripts/train/train_multicar_sequence_0004_real10hz_h100.sh"
+      ]
+    }
+  ],
+  "excluded_project_prefixes": [
+    "GEN3C/gui/",
+    "GEN3C/cosmos_predict1/tokenizer/notebook/",
+    "Depth-Estimation/Depth-Anything-V2/metric_depth/dataset/splits/",
+    "examples/"
+  ],
+  "purpose": "Code and metadata only; no weights, datasets, CUDA environments or GUI resources."
+}

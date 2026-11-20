@@ -1,0 +1,26 @@
+{
+  "tools/infer_checkpoint.py": {
+    "derived_from": "experiment/control/continuation/evaluate_checkpoint.py",
+    "changes": [
+      "Configurable workspace, experiment, checkpoint and output directory.",
+      "Supports training or test split; training clips use center window per sequence.",
+      "Refuses to overwrite an existing evaluation directory.",
+      "Exports observed RGB and VAE reconstruction for each selected clip.",
+      "Uses the original 35 sampling steps, seeds 42/123, RGB/LiDAR conditioning and inference reload validation."
+    ],
+    "gpu_runtime_validation": "Not executed in this packaging task; original evaluators were used successfully in the November 6 experiment."
+  },
+  "project/monocular_depth_estimation.py": {
+    "original": "provenance/originals/project/monocular_depth_estimation.py.txt",
+    "changes": [
+      "Correct the indentation of the MoGe branch in main(); the source file from the remote working tree fails Python syntax parsing."
+    ],
+    "scope": "Auxiliary monocular-depth command; not used by the prior cached-latent DiT training. No remote files changed."
+  },
+  "tools/run.py": {
+    "purpose": "Default dry-run; explicit hostname check and --execute for GPU execution, preserving original model training code."
+  },
+  "tools/score_inference.py": {
+    "purpose": "Use original image metric function to score configurable inference outputs and render two-column comparisons."
+  }
+}

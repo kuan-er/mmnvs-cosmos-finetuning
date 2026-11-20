@@ -1,0 +1,59 @@
+{
+  "dataset": "SJTU-Ean/data_261103",
+  "source_revision": "d9f01b80d45edc3b47b74eb336892ba471c2d74a",
+  "manifest_sha256": "572ea17863feab16b0a865d36e6687e5fafeb2a8459d6c75f2150f5bf2be3e63",
+  "split": "train",
+  "selection_rule": "Sort training sequence IDs; select six evenly spaced IDs, then the middle actual training clip in each sequence. Chosen before inference, never by visual quality.",
+  "generation_clips": [
+    "train_sequence_0000_000004_000068",
+    "train_sequence_0004_000004_000068",
+    "train_sequence_0011_000004_000068",
+    "train_sequence_0028_000004_000068",
+    "train_sequence_0033_000004_000068",
+    "train_sequence_0038_000004_000068"
+  ],
+  "denoising_clips": [
+    "train_sequence_0000_000004_000068",
+    "train_sequence_0001_000004_000068",
+    "train_sequence_0002_000004_000068",
+    "train_sequence_0003_000004_000068",
+    "train_sequence_0004_000004_000068",
+    "train_sequence_0006_000004_000068",
+    "train_sequence_0007_000004_000068",
+    "train_sequence_0008_000004_000068",
+    "train_sequence_0010_000004_000068",
+    "train_sequence_0011_000004_000068",
+    "train_sequence_0012_000004_000068",
+    "train_sequence_0015_000004_000068",
+    "train_sequence_0016_000004_000068",
+    "train_sequence_0027_000004_000068",
+    "train_sequence_0028_000004_000068",
+    "train_sequence_0029_000004_000068",
+    "train_sequence_0030_000004_000068",
+    "train_sequence_0031_000004_000068",
+    "train_sequence_0032_000004_000068",
+    "train_sequence_0033_000004_000068",
+    "train_sequence_0034_000004_000068",
+    "train_sequence_0035_000004_000068",
+    "train_sequence_0036_000004_000068",
+    "train_sequence_0037_000004_000068",
+    "train_sequence_0038_000004_000068"
+  ],
+  "seeds": [
+    42,
+    123
+  ],
+  "checkpoint_steps": [
+    175,
+    1805
+  ],
+  "sampling_steps": 35,
+  "guidance": 0.0,
+  "first_latent_seed": true,
+  "rgb_anchor_hz": 1,
+  "fps": 5,
+  "frames": 65,
+  "width": 640,
+  "height": 352,
+  "parameter_updates": 0
+}

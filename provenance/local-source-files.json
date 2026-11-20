@@ -1,0 +1,27 @@
+[
+  {
+    "path": "experiment/control/continuation/test_continuation_policy.py",
+    "source": "/Users/zhaigong/Projects/Network/output/mmnvs-training-20261105/control/continuation/test_continuation_policy.py",
+    "sha256": "d915f2a29fb2f3967b5d2a257c275d539226d4f2499d5abd31e88a5e676f8ec5"
+  },
+  {
+    "path": "environment/prepare_environment_original.sh",
+    "source": "/Users/zhaigong/Projects/Network/output/mmnvs-training-20261026/control/prepare_environment.sh",
+    "sha256": "f76fb261b572aee0fce919a2deca59d8b6e51470fd2e9d24cd9cf94ab763902c"
+  },
+  {
+    "path": "results/final-results-summary.json",
+    "source": "/Users/zhaigong/Projects/Network/output/mmnvs-training-20261105/final-results-summary.json",
+    "sha256": "e73982e6995cd31844ced79996b726790d7a4ae5df8505c9dec7c0a1399992a6"
+  },
+  {
+    "path": "results/continuation-final-results-summary.json",
+    "source": "/Users/zhaigong/Projects/Network/output/mmnvs-training-20261105/continuation-final-results-summary.json",
+    "sha256": "e4d90cb0a35254a8ba74a7855f73681ba56fd013e049277f5ca7014e849d12d4"
+  },
+  {
+    "path": "results/train_evaluation/summary.json",
+    "source": "/Users/zhaigong/Projects/Network/output/mmnvs-training-20261105/train_evaluation/summary.json",
+    "sha256": "c8501f71b9b2675b848f156f226ff471369cf7409b8ab74c3b5fb383d7d21743"
+  }
+]

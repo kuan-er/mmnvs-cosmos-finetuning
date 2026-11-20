@@ -1,0 +1,20 @@
+{
+  "image_width": 1920,
+  "image_height": 1080,
+  "camera_model": "pinhole",
+  "K": [
+    [1920.0, 0.0, 960.0],
+    [0.0, 1080.0, 540.0],
+    [0.0, 0.0, 1.0]
+  ],
+  "distortion_model": "none",
+  "distortion": [],
+  "T_camera_lidar": [
+    [0.0, 1.0, 0.0, 0.009954],
+    [-0.5, 0.0, 0.8660254, 0.049486],
+    [0.8660254, 0.0, 0.5, -0.040804],
+    [0.0, 0.0, 0.0, 1.0]
+  ],
+  "camera_to_lidar_time_offset_ms": -56.0,
+  "source_note": "sequence_0151 uses the same MID360/Orbbec calibration values as the prior collection. Translation is converted from millimeters to meters and the camera-body frame to OpenCV optical axes. The -56 ms offset is the median camera-minus-pose/paired-LiDAR timestamp offset measured in this 10 Hz capture."
+}

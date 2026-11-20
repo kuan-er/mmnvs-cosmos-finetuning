@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Logs / temp
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.temp
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+**/.DS_Store
+
+# Datasets & large generated outputs (project-specific)
+view_of_delft_PUBLIC/
+outputs/
+rendered_videos/
+evaluation_results/
+mono_depth_estimation/
+
+# Large auxiliary folders (not part of core code)
+AWS_Commands/
+additional_codes/
+Plots/
+Samples/
+comparing_methods/CU-Net/
+
+# Job / cluster specs
+job_*.yaml
+jobs_*.yaml
+python_plain_pod.yaml
+
+# Legacy prototype script
+radarPointCloud_prediction_pixel_circle_TrVeloToCam_Zvalue.m
+
+# Repo hygiene (local-only files)
+data.dvc
+pip_constraints.txt
+pixel_selector.py
+
+# Local scripts (not tracked)
+evaluate_depth_accuracy.py
+cache4d_multiview.py
+convert_mat_to_sparse_depth.py
+convert_sparse_depth_to_mat.py
+create_rendering_video_input.py
+create_rendering_multiview_waymo_video_input.py
+create_rendering_multiview_waymo_image_input.py
+
+# Local docs/config
+INPUT_PARAMETERS.md
+
+.pixi/
+
+# Local model/download caches
+.cache/
+.hf_cache/
+
+# Prepared datasets and generated intermediate data
+prepared/
+
+# Local-only working notes
+local_notes/

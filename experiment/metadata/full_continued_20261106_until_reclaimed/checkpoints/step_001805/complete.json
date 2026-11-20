@@ -1,0 +1,39 @@
+{
+  "step": 1805,
+  "args": {
+    "lora_run_dir": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/lora",
+    "init_adapter": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/lora/adapter_last.pt",
+    "checkpoint_dir": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/models",
+    "output_dir": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed",
+    "batch_size": 12,
+    "samples_per_gpu": null,
+    "warmup_samples_per_gpu": null,
+    "until_reclaimed": true,
+    "keep_last_checkpoints": 2,
+    "save_after_first_update": true,
+    "lr": 1e-06,
+    "warmup_steps": 4,
+    "validate_every": 25,
+    "checkpoint_every": 25,
+    "seed": 43,
+    "resume_checkpoint": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full/checkpoints/step_000063",
+    "evaluate_only": false,
+    "resource_probe": false,
+    "steps": null
+  },
+  "metrics": {
+    "step": 1805,
+    "train_loss": 0.16509783267974854,
+    "grad_norm": 0.3033110499382019,
+    "lr": 1e-06,
+    "batch_size_per_gpu": 12,
+    "samples_seen_per_gpu": 21660,
+    "samples_seen_global": 86640,
+    "elapsed_seconds": 27398.123254125006,
+    "peak_gpu_memory_bytes": 73240492032,
+    "validation_loss": 0.4495983399726726
+  },
+  "world_size": 4,
+  "manifest_sha256": "572ea17863feab16b0a865d36e6687e5fafeb2a8459d6c75f2150f5bf2be3e63",
+  "completed_at": 1793928372.4535956
+}

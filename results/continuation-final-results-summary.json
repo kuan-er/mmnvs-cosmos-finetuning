@@ -1,0 +1,772 @@
+{
+  "training": {
+    "checked_at": "2026-11-06T01:42:45.827927+00:00",
+    "stage": "training_stopped_by_user",
+    "full_step": 1805,
+    "additional_full_updates": 1742,
+    "last_durable_step": 1805,
+    "stopped_at_beijing": "2026-11-06T09:26:17.405214+08:00",
+    "exit_code": 0,
+    "training_process_alive": false,
+    "final_validation_loss": 0.4495983399726726,
+    "best_checkpoint": {
+      "path": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/checkpoints/step_000175",
+      "step": 175,
+      "validation_loss": 0.25205255768917223
+    },
+    "retained_complete_steps": [
+      175,
+      1800,
+      1805
+    ],
+    "new_generation_evaluation": "Completed: 36 test sequences for denoising and 6 fixed clips x 2 seeds for each of steps 175 and 1805; inference only",
+    "output_dir": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed",
+    "gpu_csv": "0, NVIDIA H100 80GB HBM3, 0 MiB, 0 %\n1, NVIDIA H100 80GB HBM3, 0 MiB, 0 %\n2, NVIDIA H100 80GB HBM3, 0 MiB, 0 %\n3, NVIDIA H100 80GB HBM3, 0 MiB, 0 %",
+    "generation_metrics": {
+      "base": {
+        "mean": {
+          "psnr_db": 9.345738507369289,
+          "ssim": 0.2895121385779325,
+          "mae_255": 71.84420721958844
+        },
+        "test_denoising_mean": 0.4477566413719345
+      },
+      "lora": {
+        "mean": {
+          "psnr_db": 15.829535549651498,
+          "ssim": 0.47915555357271306,
+          "mae_255": 30.21139091482529
+        },
+        "test_denoising_mean": 0.2577636752243119
+      },
+      "full": {
+        "mean": {
+          "psnr_db": 15.864263931712628,
+          "ssim": 0.48204163905001746,
+          "mae_255": 29.586319976892227
+        },
+        "test_denoising_mean": 0.2541696868526439
+      },
+      "vae": {
+        "mean": {
+          "psnr_db": 27.01926716189827,
+          "ssim": 0.790660552414627,
+          "mae_255": 6.837148918555333
+        },
+        "test_denoising_mean": null
+      },
+      "continued_best175": {
+        "mean": {
+          "psnr_db": 15.938163455757723,
+          "ssim": 0.48736248207277105,
+          "mae_255": 29.392350073044124
+        },
+        "test_denoising_mean": 0.252412343552957
+      },
+      "continued_last1805": {
+        "mean": {
+          "psnr_db": 16.333607663411264,
+          "ssim": 0.505482042566526,
+          "mae_255": 27.522715412653408
+        },
+        "test_denoising_mean": 0.4448281043312616
+      }
+    },
+    "interpretation": "Step 175 has the lowest observed validation denoising loss; step 1805 has the highest mean generated-image PSNR and SSIM among evaluated checkpoints. Rankings differ; do not use denoising loss alone to claim generated video regression. Same-domain held-out sequences do not establish novel-scene generalization."
+  },
+  "evaluation_protocol": {
+    "scope": "Held-out same-domain conditional RGB/LiDAR generation; not unconstrained text-to-video or proven novel-scene generalization.",
+    "metric_input": "Lossless uint8 model outputs before MP4 encoding, no real-frame substitution.",
+    "headline_frames": "Non-anchor frames only: exclude first frame and every 5th frame (1 Hz observed RGB anchors).",
+    "seeds": [
+      42,
+      123
+    ],
+    "sampling_steps": 35,
+    "completed_at": 1793929044.3148155
+  },
+  "metrics": {
+    "base": {
+      "mean": {
+        "psnr_db": 9.345738507369289,
+        "ssim": 0.2895121385779325,
+        "mae_255": 71.84420721958844
+      },
+      "per_clip_seed": [
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 9.90420934706827,
+            "ssim": 0.3471414616538984,
+            "mae_255": 67.69160688840427
+          }
+        },
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 10.683268527349481,
+            "ssim": 0.38322551232304003,
+            "mae_255": 62.66649627685547
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 9.784540273794347,
+            "ssim": 0.26949793085191714,
+            "mae_255": 69.17400814936711
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 9.707367256848404,
+            "ssim": 0.26564260514923066,
+            "mae_255": 69.42283975161038
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 9.435202035266354,
+            "ssim": 0.29448606963228674,
+            "mae_255": 69.60619754057664
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 8.837801654977206,
+            "ssim": 0.28143298045864995,
+            "mae_255": 74.77759188872118
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 9.250775870164697,
+            "ssim": 0.28883848657610434,
+            "mae_255": 73.53790209843562
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 9.369881031861082,
+            "ssim": 0.2910150919401477,
+            "mae_255": 71.90502166748047
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 9.247859451531715,
+            "ssim": 0.26649882191636826,
+            "mae_255": 72.22969950162448
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 8.720134704398912,
+            "ssim": 0.25781963595402285,
+            "mae_255": 77.02092992342435
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 8.607519272221504,
+            "ssim": 0.2780006629685979,
+            "mae_255": 77.17102380899283
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 8.600302662949476,
+            "ssim": 0.2505464035109265,
+            "mae_255": 76.92716913956862
+          }
+        }
+      ],
+      "test_denoising_mean": 0.4477566413719345
+    },
+    "lora": {
+      "mean": {
+        "psnr_db": 15.829535549651498,
+        "ssim": 0.47915555357271306,
+        "mae_255": 30.21139091482529
+      },
+      "per_clip_seed": [
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 19.864345080549796,
+            "ssim": 0.6154738351146972,
+            "mae_255": 16.877067217460045
+          }
+        },
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 19.732914370726316,
+            "ssim": 0.6128568435594909,
+            "mae_255": 16.534337052932152
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 16.920747620773586,
+            "ssim": 0.4618604684433849,
+            "mae_255": 23.77119308251601
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 17.176101097981977,
+            "ssim": 0.4571933869876655,
+            "mae_255": 22.090684780707726
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 13.710338737332423,
+            "ssim": 0.4541722001585855,
+            "mae_255": 40.62035960417528
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 14.781114817232448,
+            "ssim": 0.483010225695901,
+            "mae_255": 33.466610780129066
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 13.85926470306999,
+            "ssim": 0.44257334773640744,
+            "mae_255": 38.98227662306566
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 14.581599149582239,
+            "ssim": 0.4628315803477322,
+            "mae_255": 34.3611322916471
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 13.298037543014324,
+            "ssim": 0.42522858601149083,
+            "mae_255": 43.07100716004005
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 13.300516670919139,
+            "ssim": 0.4276051091793847,
+            "mae_255": 42.55756075565632
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 16.395115756644163,
+            "ssim": 0.45150519144118156,
+            "mae_255": 25.126389723557693
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 16.33433104799158,
+            "ssim": 0.45555586819663624,
+            "mae_255": 25.078071906016422
+          }
+        }
+      ],
+      "test_denoising_mean": 0.2577636752243119
+    },
+    "full": {
+      "mean": {
+        "psnr_db": 15.864263931712628,
+        "ssim": 0.48204163905001746,
+        "mae_255": 29.586319976892227
+      },
+      "per_clip_seed": [
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 19.592972678900022,
+            "ssim": 0.595544352534538,
+            "mae_255": 17.973481572591343
+          }
+        },
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 18.691163815728682,
+            "ssim": 0.5928280005451694,
+            "mae_255": 19.103342193823593
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 17.22151030100923,
+            "ssim": 0.47588979530784853,
+            "mae_255": 22.65594878563514
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 16.37988531914991,
+            "ssim": 0.4460922691013902,
+            "mae_255": 26.32619263575627
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 14.734371793847636,
+            "ssim": 0.49321967397733946,
+            "mae_255": 33.02414318231436
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 14.058602082151934,
+            "ssim": 0.4639143732995666,
+            "mae_255": 36.791429629692665
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 15.104464195746468,
+            "ssim": 0.48144331150431563,
+            "mae_255": 31.617174992194542
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 14.832637612196585,
+            "ssim": 0.46832065921209814,
+            "mae_255": 34.56808556043185
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 13.0267494042366,
+            "ssim": 0.4182185407125258,
+            "mae_255": 44.83841428389916
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 13.281133479909036,
+            "ssim": 0.41886217557271826,
+            "mae_255": 40.74958025492155
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 16.913695856405067,
+            "ssim": 0.47095042930556874,
+            "mae_255": 23.353386127031765
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 16.533980641270354,
+            "ssim": 0.45921608752713045,
+            "mae_255": 24.034660504414486
+          }
+        }
+      ],
+      "test_denoising_mean": 0.2541696868526439
+    },
+    "vae": {
+      "mean": {
+        "psnr_db": 27.01926716189827,
+        "ssim": 0.790660552414627,
+        "mae_255": 6.837148918555333
+      },
+      "per_clip_seed": [
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": null,
+          "summary": {
+            "psnr_db": 28.402647862887594,
+            "ssim": 0.8371675472692844,
+            "mae_255": 5.690604191560012
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": null,
+          "summary": {
+            "psnr_db": 26.202726466319568,
+            "ssim": 0.7619620984389495,
+            "mae_255": 7.562491783728967
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": null,
+          "summary": {
+            "psnr_db": 28.017506029282515,
+            "ssim": 0.7967503985625181,
+            "mae_255": 6.154799232116113
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": null,
+          "summary": {
+            "psnr_db": 26.331657824295373,
+            "ssim": 0.7712979963889407,
+            "mae_255": 7.232919500424312
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": null,
+          "summary": {
+            "psnr_db": 26.565103286613514,
+            "ssim": 0.7891890122712588,
+            "mae_255": 7.242274256852957
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": null,
+          "summary": {
+            "psnr_db": 26.595961501991034,
+            "ssim": 0.7875962615568105,
+            "mae_255": 7.139804546649639
+          }
+        }
+      ]
+    },
+    "continued_best175": {
+      "per_clip_seed": [
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 19.421489614688856,
+            "ssim": 0.5998577310709192,
+            "mae_255": 18.61466173025278
+          }
+        },
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 18.378380705000573,
+            "ssim": 0.5787399897847253,
+            "mae_255": 22.64375275831956
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 17.148743200787596,
+            "ssim": 0.4656524970509589,
+            "mae_255": 23.31869681064899
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 17.037432878302,
+            "ssim": 0.4617656722930483,
+            "mae_255": 23.055207655980038
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 13.904255929505043,
+            "ssim": 0.47148879274199473,
+            "mae_255": 36.346689444321854
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 14.775378518648942,
+            "ssim": 0.48369727662224904,
+            "mae_255": 32.43057027229896
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 14.910454596179612,
+            "ssim": 0.4852958182977929,
+            "mae_255": 31.66999310713548
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 15.380744771428368,
+            "ssim": 0.4998903941219106,
+            "mae_255": 30.176604380974403
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 12.895876217574576,
+            "ssim": 0.4202743773896346,
+            "mae_255": 45.72518559602591
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 13.139218440020937,
+            "ssim": 0.4207304594471931,
+            "mae_255": 44.06949435747587
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 16.990355845974243,
+            "ssim": 0.47776943975172437,
+            "mae_255": 22.939803215173576
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 17.27563075098192,
+            "ssim": 0.483187336301102,
+            "mae_255": 21.71754154792199
+          }
+        }
+      ],
+      "mean": {
+        "psnr_db": 15.938163455757723,
+        "ssim": 0.48736248207277105,
+        "mae_255": 29.392350073044124
+      },
+      "test_denoising_mean": 0.252412343552957,
+      "validation_reload": {
+        "passed": true,
+        "expected": 0.25205255768917223,
+        "actual": 0.25212395991440173
+      },
+      "checkpoint": {
+        "path": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/checkpoints/step_000175",
+        "step": 175,
+        "manifest_sha256": "572ea17863feab16b0a865d36e6687e5fafeb2a8459d6c75f2150f5bf2be3e63",
+        "complete_marker_sha256": "beba888b5ab9bc49b1f271c1d92ab06d057b274f65d439e1bc0fb9397664b6a6"
+      }
+    },
+    "continued_last1805": {
+      "per_clip_seed": [
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 18.395581751213328,
+            "ssim": 0.5902902971916654,
+            "mae_255": 21.469924761698795
+          }
+        },
+        {
+          "clip": "test_sequence_0058_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 19.6434730564396,
+            "ssim": 0.6204290266539009,
+            "mae_255": 17.121441437647892
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 18.02327110146599,
+            "ssim": 0.49453124062374704,
+            "mae_255": 20.07207753108098
+          }
+        },
+        {
+          "clip": "test_sequence_0065_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 17.82686868422002,
+            "ssim": 0.48399725622040085,
+            "mae_255": 20.43551388153663
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 14.635190519499387,
+            "ssim": 0.4880848694585357,
+            "mae_255": 35.79078619296734
+          }
+        },
+        {
+          "clip": "test_sequence_0075_000004_000068",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 14.309884581243308,
+            "ssim": 0.49157141297590423,
+            "mae_255": 36.139651830379776
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 15.287388035948624,
+            "ssim": 0.4986914549306193,
+            "mae_255": 30.388584503760704
+          }
+        },
+        {
+          "clip": "test_sequence_0082_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 16.704044598870393,
+            "ssim": 0.5265934933708425,
+            "mae_255": 24.045344902918888
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 14.245496965992176,
+            "ssim": 0.4723635668816977,
+            "mae_255": 37.33325200814467
+          }
+        },
+        {
+          "clip": "test_sequence_0090_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 13.724938330577288,
+            "ssim": 0.46688474531246454,
+            "mae_255": 39.32815984579233
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": 42,
+          "summary": {
+            "psnr_db": 16.590784179848832,
+            "ssim": 0.46749216117043224,
+            "mae_255": 24.17663079041701
+          }
+        },
+        {
+          "clip": "test_sequence_0098_000003_000067",
+          "seed": 123,
+          "summary": {
+            "psnr_db": 16.6163701556162,
+            "ssim": 0.4648549860080996,
+            "mae_255": 23.971217265495888
+          }
+        }
+      ],
+      "mean": {
+        "psnr_db": 16.333607663411264,
+        "ssim": 0.505482042566526,
+        "mae_255": 27.522715412653408
+      },
+      "test_denoising_mean": 0.4448281043312616,
+      "validation_reload": {
+        "passed": true,
+        "expected": 0.4495983399726726,
+        "actual": 0.4499215869991868
+      },
+      "checkpoint": {
+        "path": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/checkpoints/step_001805",
+        "step": 1805,
+        "manifest_sha256": "572ea17863feab16b0a865d36e6687e5fafeb2a8459d6c75f2150f5bf2be3e63",
+        "complete_marker_sha256": "97f696a6b6304e3b8d8a2b78ef09a6bca8d61006f4f6c1f308fabf64f1170753"
+      }
+    }
+  },
+  "visual_inspection": {
+    "files": [
+      "evaluation/continuation_comparisons/test_sequence_0058_000003_000067.jpg",
+      "evaluation/continuation_comparisons/test_sequence_0090_000003_000067.jpg"
+    ],
+    "observation": "Sampled frames show reduced background distortions in some step-1805 outputs, but vehicle shape/location mismatch and blur remain. Not every clip or seed improves. No dedicated temporal-consistency metric was evaluated."
+  }
+}

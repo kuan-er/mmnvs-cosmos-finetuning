@@ -1,0 +1,10 @@
+{
+  "files": {
+    "train_full_continuous.py": "b98e7bd9cf3b713067d38e3a5a48ffc8e57b2fedc2381ccaab6c0a0cd0a5690b",
+    "continuation_policy.py": "effd70dbd4ac0bed54c634da3b46b670c64439b850cbf1e66cb37c291bdb0a4a",
+    "run_continuation.py": "d082ce7a797ee71fdcb2035c485c9d0dea819c8661c00d1836cbb540c8f8d19f"
+  },
+  "train_lora_core_sha256": "0a13c90abae90db2cafe39e47acfa7a28caea7107d112cf7cbf39c0bccdd0f12",
+  "parent_train_full_sha256": "f5f45f4223481d58d6f5ee35ca6fa7c5a07522c91909991bda87961d8507fcd5",
+  "purpose": "Authorized continuation until node reclamation; original two-stage experiment is immutable."
+}

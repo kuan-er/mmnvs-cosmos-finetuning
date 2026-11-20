@@ -1,0 +1,24 @@
+{
+  "completed_steps": 63,
+  "samples_seen_per_gpu": 756,
+  "samples_seen_global": 3024,
+  "target_samples_per_gpu": null,
+  "trainable_dit_parameters": 7237257216,
+  "parameter_probe_changed": true,
+  "baseline_validation_loss": 0.2574990951904544,
+  "final_metrics": {
+    "step": 63,
+    "train_loss": 0.2874591648578644,
+    "grad_norm": 0.19014877080917358,
+    "lr": 1e-06,
+    "batch_size_per_gpu": 12,
+    "samples_seen_per_gpu": 756,
+    "samples_seen_global": 3024,
+    "elapsed_seconds": 944.3060480239801,
+    "peak_gpu_memory_bytes": 73240491520,
+    "validation_loss": 0.2537422743108537
+  },
+  "training_seconds": 992.5265929369489,
+  "limitation": "Held-out sequences from the same model-road domain; this does not establish unseen-scene generalization. RGB sampling jitter up to 106 ms and unknown lens distortion remain.",
+  "resource_probe": false
+}

@@ -1,0 +1,40 @@
+{
+  "time": 1793878608.9891984,
+  "reason": "All depth workers stopped at sequence_0042 because divergent raw trajectories moved compensated points out of view.",
+  "pose_excluded_sequences": [
+    "sequence_0040",
+    "sequence_0042",
+    "sequence_0043",
+    "sequence_0044",
+    "sequence_0045",
+    "sequence_0046",
+    "sequence_0048",
+    "sequence_0049",
+    "sequence_0050",
+    "sequence_0051",
+    "sequence_0052",
+    "sequence_0053",
+    "sequence_0054",
+    "sequence_0055",
+    "sequence_0056"
+  ],
+  "short_sequences_already_excluded": 4,
+  "sequence_counts": {
+    "train": 25,
+    "validation": 9,
+    "test": 36
+  },
+  "clip_counts": {
+    "train": 66,
+    "validation": 9,
+    "test": 36
+  },
+  "needed_depth_frames": 4714,
+  "retained_existing_depth_frames": 2374,
+  "all_needed_frames_have_visible_lidar": true,
+  "minimum_visible_points": 1165,
+  "manifest_sha256": "572ea17863feab16b0a865d36e6687e5fafeb2a8459d6c75f2150f5bf2be3e63",
+  "original_archive_and_raw_files_unchanged": true,
+  "lora_updates": 714,
+  "full_updates": 63
+}

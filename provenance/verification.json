@@ -1,0 +1,127 @@
+{
+  "python_ast": {
+    "passed": true,
+    "files": 450
+  },
+  "remote_sources": {
+    "passed": true,
+    "files": 515,
+    "one_original_preserved_with_local_indentation_fix": true
+  },
+  "local_sources": {
+    "passed": true,
+    "files": 5
+  },
+  "launch_planning": {
+    "passed": true,
+    "modes": {
+      "resume": {
+        "mode": "resume",
+        "execute": false,
+        "cwd": "/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/project",
+        "command": [
+          "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/envs/cosmos_dit/bin/python",
+          "-m",
+          "torch.distributed.run",
+          "--standalone",
+          "--nproc_per_node=4",
+          "--max-restarts=0",
+          "/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/experiment/control/continuation/train_full_continuous.py",
+          "--lora-run-dir",
+          "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/lora",
+          "--init-adapter",
+          "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/lora/adapter_last.pt",
+          "--checkpoint-dir",
+          "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/models",
+          "--output-dir",
+          "/private/var/folders/lj/y51_rr8d579bvyb8jfc1gsq80000gn/T/tmpaw14nuh4/resume",
+          "--resume-checkpoint",
+          "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/checkpoints/step_001805",
+          "--until-reclaimed",
+          "--save-after-first-update",
+          "--batch-size",
+          "12",
+          "--lr",
+          "1e-06",
+          "--warmup-steps",
+          "4",
+          "--seed",
+          "43",
+          "--validate-every",
+          "25",
+          "--checkpoint-every",
+          "25",
+          "--keep-last-checkpoints",
+          "2"
+        ],
+        "CUDA_VISIBLE_DEVICES": "0,1,2,3",
+        "PYTHONPATH": "/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/experiment/control/continuation:/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/experiment/control:/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/project:/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/project/GEN3C",
+        "checkpoint": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/checkpoints/step_001805",
+        "output": "/private/var/folders/lj/y51_rr8d579bvyb8jfc1gsq80000gn/T/tmpaw14nuh4/resume"
+      },
+      "infer": {
+        "mode": "infer",
+        "execute": false,
+        "cwd": "/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/project",
+        "command": [
+          "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/envs/cosmos_dit/bin/python",
+          "-m",
+          "torch.distributed.run",
+          "--standalone",
+          "--nproc_per_node=1",
+          "/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/tools/infer_checkpoint.py",
+          "--workspace",
+          "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace",
+          "--experiment",
+          "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105",
+          "--checkpoint",
+          "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/checkpoints/step_001805",
+          "--output-dir",
+          "/private/var/folders/lj/y51_rr8d579bvyb8jfc1gsq80000gn/T/tmpaw14nuh4/infer",
+          "--split",
+          "train"
+        ],
+        "CUDA_VISIBLE_DEVICES": "0",
+        "PYTHONPATH": "/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/experiment/control/continuation:/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/experiment/control:/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/project:/Users/zhaigong/Projects/Network/mmnvs-training-kit-20261120/project/GEN3C",
+        "checkpoint": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full_continued_20261106_until_reclaimed/checkpoints/step_001805",
+        "output": "/private/var/folders/lj/y51_rr8d579bvyb8jfc1gsq80000gn/T/tmpaw14nuh4/infer"
+      }
+    },
+    "wrong_host_rejected_before_mutation": true
+  },
+  "existing_checkpoint_policy_tests": {
+    "passed": true,
+    "result": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.009s\n\nOK"
+  },
+  "historical_clip_selection_preserved": {
+    "passed": true,
+    "train": {
+      "generation_clips": [
+        "train_sequence_0000_000004_000068",
+        "train_sequence_0004_000004_000068",
+        "train_sequence_0011_000004_000068",
+        "train_sequence_0028_000004_000068",
+        "train_sequence_0033_000004_000068",
+        "train_sequence_0038_000004_000068"
+      ],
+      "denoising_sequences": 25
+    },
+    "test": {
+      "generation_clips": [
+        "test_sequence_0058_000003_000067",
+        "test_sequence_0065_000003_000067",
+        "test_sequence_0075_000004_000068",
+        "test_sequence_0082_000003_000067",
+        "test_sequence_0090_000003_000067",
+        "test_sequence_0098_000003_000067"
+      ],
+      "denoising_sequences": 36
+    }
+  },
+  "credential_pattern_scan": {
+    "passed": true,
+    "hits": []
+  },
+  "gpu_runtime_tested": false,
+  "verification_scope": "Integrity, Python syntax, dry-run command assembly, hostname refusal, historic selection matching and existing retention policy tests. No GPU training or inference was launched."
+}

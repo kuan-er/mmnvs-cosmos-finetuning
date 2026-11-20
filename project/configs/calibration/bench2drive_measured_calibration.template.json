@@ -1,0 +1,19 @@
+{
+  "image_width": 1920,
+  "image_height": 1080,
+  "camera_model": "pinhole",
+  "K": [
+    [null, 0.0, null],
+    [0.0, null, null],
+    [0.0, 0.0, 1.0]
+  ],
+  "distortion_model": "plumb_bob",
+  "distortion": [null, null, null, null, null],
+  "T_camera_lidar": [
+    [null, null, null, null],
+    [null, null, null, null],
+    [null, null, null, null],
+    [0.0, 0.0, 0.0, 1.0]
+  ],
+  "camera_to_lidar_time_offset_ms": 0.0
+}

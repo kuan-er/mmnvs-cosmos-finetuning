@@ -1,0 +1,63 @@
+{
+  "checked_at_utc": "2026-11-05T17:29:35.665036+00:00",
+  "stage": "completed",
+  "completed_at_beijing": "2026-11-06T00:09:12.617482+08:00",
+  "optimizer_updates": {
+    "lora": 714,
+    "full": 63
+  },
+  "training_seconds": {
+    "lora": 12741.522246123,
+    "full": 992.5265929369489
+  },
+  "batch_per_gpu": {
+    "lora": 16,
+    "full": 12
+  },
+  "validation_loss": {
+    "base": 0.45345115661621094,
+    "lora": 0.2575067499721492,
+    "full": 0.2537422743108537
+  },
+  "test_denoising_36_sequences": {
+    "base": 0.4477566413719345,
+    "lora": 0.2577636752243119,
+    "full": 0.2541696868526439
+  },
+  "generation_6_sequences_2_seeds_non_anchor_frames": {
+    "base": {
+      "psnr_db": 9.345738507369289,
+      "ssim": 0.2895121385779325,
+      "mae_255": 71.84420721958844
+    },
+    "lora": {
+      "psnr_db": 15.829535549651498,
+      "ssim": 0.47915555357271306,
+      "mae_255": 30.21139091482529
+    },
+    "full": {
+      "psnr_db": 15.864263931712628,
+      "ssim": 0.48204163905001746,
+      "mae_255": 29.586319976892227
+    },
+    "vae": {
+      "psnr_db": 27.01926716189827,
+      "ssim": 0.790660552414627,
+      "mae_255": 6.837148918555333
+    }
+  },
+  "lora_reload_passed": true,
+  "full_reload_passed": true,
+  "scope": "Held-out same-domain conditional RGB/LiDAR generation; not unconstrained text-to-video or proven novel-scene generalization.",
+  "generation_note": "VAE reconstruction baseline uses the same 6 clips once each; all generative variants use seeds 42 and 123.",
+  "full_vs_lora_generation_improved_cases": {
+    "psnr": 6,
+    "ssim": 6,
+    "total": 12
+  },
+  "artifacts": {
+    "metrics": "evaluation/metrics.json",
+    "comparison_images": "evaluation/comparisons",
+    "remote_checkpoint": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full/checkpoints/step_000063"
+  }
+}

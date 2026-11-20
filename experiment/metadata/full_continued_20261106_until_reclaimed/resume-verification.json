@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "checkpoint": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105/full/checkpoints/step_000063",
+  "step": 63,
+  "expected_validation_loss": 0.2537422743108537,
+  "actual_validation_loss": 0.2537422743108537,
+  "optimizer_state_by_rank": [
+    {
+      "rank": 0,
+      "state_entries": 173,
+      "minimum_step": 63,
+      "maximum_step": 63
+    },
+    {
+      "rank": 1,
+      "state_entries": 338,
+      "minimum_step": 63,
+      "maximum_step": 63
+    },
+    {
+      "rank": 2,
+      "state_entries": 57,
+      "minimum_step": 63,
+      "maximum_step": 63
+    },
+    {
+      "rank": 3,
+      "state_entries": 89,
+      "minimum_step": 63,
+      "maximum_step": 63
+    }
+  ],
+  "rng_restored": true,
+  "time": 1793900934.1717887
+}

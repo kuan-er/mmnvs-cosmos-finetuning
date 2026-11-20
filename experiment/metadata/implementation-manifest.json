@@ -1,0 +1,44 @@
+{
+  "files": {
+    "prepare_dataset.py": "61ea2ba2d9c5c471ddffc0e3e35e855c8d972cc045eaadfe67f56fabe5510a62",
+    "prepare_depth.py": "49d1811ecf5f89d122be7363e72c1ff83b823e171e606d446a01d9d130ef58de",
+    "train_lora_core.py": "0a13c90abae90db2cafe39e47acfa7a28caea7107d112cf7cbf39c0bccdd0f12",
+    "train_lora.py": "db8a0f730c7d8cbc313d7257d8909cab6e8b8b2091333f3b0002636dcb8f88d7",
+    "train_full.py": "f5f45f4223481d58d6f5ee35ca6fa7c5a07522c91909991bda87961d8507fcd5",
+    "workflow.py": "f80fd221785376c6a10840623fdba63b31e34ac27106cb4c3b29c460b7aeff5c",
+    "evaluate.py": "99df39f7fd99904247f2fa4359dda335b7855d04968ad523ec818cbda1a379b1",
+    "evaluate_metrics.py": "81e76143ce4b8ee20c90deb335035d87b62fb5c71e8572135c1e92e958ae670a",
+    "audit_pose_quality.py": "0a08f9f5eec4aa554eae982789ed385c5e9bee2535a033eaa7b5083f1f420f06",
+    "apply_pose_quality_revision.py": "f0bdd3029207efd893cf2334a19c725a59c088d2080fa4a84d01dae981a2754a"
+  },
+  "lora_updates": 714,
+  "full_updates": 63,
+  "new_clip_frames": 65,
+  "nominal_model_fps": 5,
+  "rgb_anchor_hz": 1,
+  "batch_size": "autotuned on real new-data latent cache with 4 H100s",
+  "formal_initialization": "fresh original Gen3C-Cosmos-7B, then LoRA step714 adapter, then full63",
+  "formal_training_started": false,
+  "pilot_crc_files": 392,
+  "pilot_raw_crc_passed": true,
+  "calibration_crc_matching_sequences": 89,
+  "pilot_depth_passed": true,
+  "pilot_depth_frames": 72,
+  "pilot_geometry_visible_points": 2297,
+  "pilot_depth_coverage": 0.9692915482954545,
+  "pilot_latent_cache_passed": true,
+  "pilot_latent_shape": [
+    1,
+    16,
+    9,
+    44,
+    80
+  ],
+  "pose_quality_recovery": {
+    "gate": "p95 speed <=5 m/s and maximum speed <=10 m/s; all retained raw trajectories are below 0.16 m/s",
+    "excluded_sequences": 15,
+    "lora_updates": 714,
+    "full_updates": 63,
+    "test_set_unchanged": true
+  }
+}

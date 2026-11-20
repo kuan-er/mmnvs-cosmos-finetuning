@@ -1,0 +1,15 @@
+{
+  "prepared_at": 1792953004.5151668,
+  "python": "3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]",
+  "packages": {
+    "torch": "2.7.0+cu128",
+    "torchvision": "0.22.0+cu128",
+    "transformer-engine": "2.2+cu128.torch27",
+    "megatron-core": "0.10.0",
+    "diffusers": "0.32.2",
+    "numpy": "1.26.4",
+    "warp-lang": "1.7.2",
+    "tensorboard": "2.21.0"
+  },
+  "state": "packages_installed_imports_not_yet_verified"
+}

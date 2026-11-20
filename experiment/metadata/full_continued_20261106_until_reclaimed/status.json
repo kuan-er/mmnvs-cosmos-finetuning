@@ -1,0 +1,15 @@
+{
+  "state": "stopped_after_signal",
+  "updated_at": 1793928372.4584014,
+  "last_durable_step": 1805,
+  "step": 1805,
+  "train_loss": 0.16509783267974854,
+  "grad_norm": 0.3033110499382019,
+  "lr": 1e-06,
+  "batch_size_per_gpu": 12,
+  "samples_seen_per_gpu": 21660,
+  "samples_seen_global": 86640,
+  "elapsed_seconds": 27398.123254125006,
+  "peak_gpu_memory_bytes": 73240492032,
+  "validation_loss": 0.4495983399726726
+}

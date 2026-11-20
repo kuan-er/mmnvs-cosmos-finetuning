@@ -1,0 +1,95 @@
+{
+  "scope": "Clips actually included in training, not held-out generalization.",
+  "generation_clips": [
+    "train_sequence_0000_000004_000068",
+    "train_sequence_0004_000004_000068",
+    "train_sequence_0011_000004_000068",
+    "train_sequence_0028_000004_000068",
+    "train_sequence_0033_000004_000068",
+    "train_sequence_0038_000004_000068"
+  ],
+  "seeds": [
+    42,
+    123
+  ],
+  "sampling_steps": 35,
+  "frames": 65,
+  "fps": 5,
+  "width": 640,
+  "height": 352,
+  "parameter_updates": 0,
+  "metrics": {
+    "full175": {
+      "train_generation": {
+        "psnr_db": 17.520984698912937,
+        "ssim": 0.5509198792491489,
+        "mae_255": 23.978012544222366
+      },
+      "test_generation": {
+        "psnr_db": 15.938163455757723,
+        "ssim": 0.48736248207277105,
+        "mae_255": 29.392350073044124
+      },
+      "train_denoising_loss": 0.21553486381967862,
+      "test_denoising_loss": 0.252412343552957,
+      "train_denoising_sequences": 25
+    },
+    "full1805": {
+      "train_generation": {
+        "psnr_db": 19.811986340616105,
+        "ssim": 0.6188776963531536,
+        "mae_255": 17.69928456499026
+      },
+      "test_generation": {
+        "psnr_db": 16.333607663411264,
+        "ssim": 0.505482042566526,
+        "mae_255": 27.522715412653408
+      },
+      "train_denoising_loss": 0.10433888221780459,
+      "test_denoising_loss": 0.4448281043312616,
+      "train_denoising_sequences": 25
+    }
+  },
+  "comparison_layout": [
+    "Observed training RGB",
+    "Full DiT step 175",
+    "Full DiT step 1805"
+  ],
+  "comparison_seed": 42,
+  "pairwise_improvement_counts": {
+    "psnr_db": 12,
+    "ssim": 12
+  },
+  "pairwise_comparisons": 12,
+  "visual_inspection": {
+    "contact_sheets_reviewed": [
+      "comparisons/train_sequence_0000_000004_000068.jpg",
+      "comparisons/train_sequence_0004_000004_000068.jpg",
+      "comparisons/train_sequence_0011_000004_000068.jpg",
+      "comparisons/train_sequence_0028_000004_000068.jpg",
+      "comparisons/train_sequence_0033_000004_000068.jpg",
+      "comparisons/train_sequence_0038_000004_000068.jpg"
+    ],
+    "frame_indices": [
+      7,
+      22,
+      37,
+      52
+    ],
+    "observations": [
+      "Step 1805 improves appearance in several straight-road and vehicle examples, including sequence 0004 and 0028.",
+      "Turning/viewpoint-change examples 0011 and 0033 still show blur and building, road or vegetation distortions; training-set generation is not an exact reconstruction."
+    ],
+    "temporal_metric_measured": false
+  },
+  "artifact_verification": {
+    "comparison_videos": 6,
+    "frames_per_video": 65,
+    "duration_seconds": 13,
+    "dimensions": [
+      1920,
+      384
+    ],
+    "download_sha256_verified": true
+  }
+}

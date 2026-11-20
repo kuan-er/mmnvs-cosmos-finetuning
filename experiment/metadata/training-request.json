@@ -1,0 +1,43 @@
+{
+  "dataset": "SJTU-Ean/data_261103",
+  "dataset_revision": "d9f01b80d45edc3b47b74eb336892ba471c2d74a",
+  "requested_lora_updates": 714,
+  "requested_full_dit_updates": 63,
+  "budget_policy": "User explicitly selected optimizer update counts, not the previous global sample-count budget.",
+  "initialization": "Fresh pretrained Gen3C-Cosmos-7B, then LoRA, then merge and full-DiT training; prior sequence_0004 checkpoints are used only in isolated resource probes.",
+  "server_id": 14,
+  "namespace": "yk",
+  "hostname": "yzj-bench2dex-yk-gr00t-7--505a816d1735-uut5vzrwz5",
+  "gpu": "4 x H100 80GB",
+  "state": "resuming_after_pose_quality_filter",
+  "evaluation_policy": "Train/validation/test split by complete sequences or recording groups, before windowing; no test clips in optimization or checkpoint selection. Report same-scene versus new-scene limits after visual audit.",
+  "frames_and_fps": {
+    "frames": 65,
+    "nominal_model_fps": 5,
+    "anchor_rgb_hz": 1,
+    "policy": "Strictly increasing unique real RGB observations selected near a 5 Hz grid, max 106 ms jitter; actual timestamps used for poses and causal LiDAR alignment."
+  },
+  "artifact_root": "/inspire/hdd2/project/roboticsystem2/ky26063/mmnvs-workspace/experiments/data_261103_20261105",
+  "split_counts": {
+    "train": 25,
+    "validation": 9,
+    "test": 36
+  },
+  "pose_quality_excluded_sequences": [
+    "sequence_0040",
+    "sequence_0042",
+    "sequence_0043",
+    "sequence_0044",
+    "sequence_0045",
+    "sequence_0046",
+    "sequence_0048",
+    "sequence_0049",
+    "sequence_0050",
+    "sequence_0051",
+    "sequence_0052",
+    "sequence_0053",
+    "sequence_0054",
+    "sequence_0055",
+    "sequence_0056"
+  ]
+}

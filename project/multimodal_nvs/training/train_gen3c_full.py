@@ -1,0 +1,280 @@
+"""Fine-tune every DiT parameter from a merged LoRA adapter using FSDP.
+
+Uses the existing per-frame-LiDAR latent cache and EDM objective. Tokenizer,
+conditioner and text embedding behavior are unchanged. Checkpoints contain
+sharded model/AdamW states plus per-rank RNG state and a completion marker.
+"""
+from __future__ import annotations
+
+import argparse
+import functools
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import random
+import time
+from types import SimpleNamespace
+
+import torch
+import torch.distributed as dist
+import torch.distributed.checkpoint as dcp
+import torch.nn.functional as F
+from torch.distributed.algorithms._checkpoint.checkpoint_wrapper import (
+    apply_activation_checkpointing, checkpoint_wrapper, CheckpointImpl,
+)
+from torch.distributed.checkpoint.state_dict import get_state_dict, set_state_dict, StateDictOptions
+from torch.distributed.fsdp import FullyShardedDataParallel as FSDP, MixedPrecision, ShardingStrategy
+from torch.distributed.fsdp.wrap import ModuleWrapPolicy
+
+from multimodal_nvs.training.train_gen3c_lora import (
+    DiffusionGen3CModel, load_model_by_config, load_network_model,
+    load_adapter, loss_on_clip, validate,
+)
+from cosmos_predict1.diffusion.module.attention import Attention
+
+
+def atomic_json(path, value):
+    temp = path.with_suffix('.tmp')
+    temp.write_text(json.dumps(value, indent=2) + '\n')
+    temp.replace(path)
+
+
+@torch.no_grad()
+def merge_adapter(net):
+    """Merge scale * up @ down in FP32 and verify each linear map numerically."""
+    net.float()
+    merged = []
+    generator = torch.Generator(device='cuda').manual_seed(190026)
+    for name, module in list(net.named_modules()):
+        if not isinstance(module, Attention) or not getattr(module, 'peft_lora_enabled', False):
+            continue
+        for key in ('q', 'k', 'v', 'out'):
+            if not getattr(module, f'{key}_lora_enabled', False):
+                continue
+            adapter = getattr(module, f'to_{key}_lora')
+            projection = getattr(module, f'to_{key}')
+            if isinstance(projection, torch.nn.Sequential):
+                projection = projection[0]
+            down, up = adapter.net[0].weight, adapter.net[1].weight
+            assert down.ndim == up.ndim == 2
+            scale = getattr(module, f'{key}_lora_scale')
+            x = torch.randn(4, down.shape[1], generator=generator, device='cuda')
+            before = F.linear(x, projection.weight, projection.bias) + scale * F.linear(F.linear(x, down), up)
+            projection.weight.add_(up @ down, alpha=scale)
+            after = F.linear(x, projection.weight, projection.bias)
+            relative = (before - after).abs().max().item() / max(before.abs().max().item(), 1e-8)
+            if relative > 2e-5:
+                raise RuntimeError(f'LoRA merge mismatch {name}.{key}: {relative}')
+            merged.append({'layer': f'{name}.to_{key}', 'max_relative_error': relative})
+            delattr(module, f'to_{key}_lora')
+            setattr(module, f'{key}_lora_enabled', False)
+        module.peft_lora_enabled = False
+        module.cal_qkv = Attention.cal_qkv.__get__(module, module.__class__)
+        module.cal_attn = Attention.cal_attn.__get__(module, module.__class__)
+    assert merged, 'No LoRA projections were merged'
+    assert not any('lora' in name for name, _ in net.named_parameters())
+    net.requires_grad_(True)
+    return merged
+
+
+class TrainingState:
+    def __init__(self, net, optimizer):
+        self.net, self.optimizer = net, optimizer
+
+    def state_dict(self):
+        model, optimizer = get_state_dict(self.net, self.optimizer, options=StateDictOptions(cpu_offload=True))
+        return {'model': model, 'optimizer': optimizer}
+
+    def load_state_dict(self, state):
+        result = set_state_dict(self.net, self.optimizer, model_state_dict=state['model'],
+                                optim_state_dict=state['optimizer'])
+        if result.missing_keys or result.unexpected_keys:
+            raise RuntimeError(f'Checkpoint key mismatch: {result}')
+
+
+def save_checkpoint(out, state, step, args, metrics, manifest_hash):
+    directory = out / 'checkpoints' / f'step_{step:06d}'
+    directory.mkdir(parents=True, exist_ok=True)
+    if (directory / 'complete.json').exists():
+        raise RuntimeError(f'Refusing to overwrite completed checkpoint {directory}')
+    dcp.save({'training': state}, checkpoint_id=directory)
+    rng = {'python': random.getstate(), 'torch': torch.get_rng_state(),
+           'cuda': torch.cuda.get_rng_state()}
+    torch.save(rng, directory / f'rng_rank_{dist.get_rank()}.pt')
+    dist.barrier()
+    if dist.get_rank() == 0:
+        record = {'step': step, 'args': vars(args), 'metrics': metrics, 'world_size': dist.get_world_size(),
+                  'manifest_sha256': manifest_hash, 'completed_at': time.time()}
+        atomic_json(directory / 'complete.json', record)
+        atomic_json(out / 'latest_checkpoint.json', {'path': str(directory), **record})
+    dist.barrier()
+    return directory
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--lora-run-dir', required=True)
+    parser.add_argument('--init-adapter', required=True)
+    parser.add_argument('--checkpoint-dir', required=True)
+    parser.add_argument('--output-dir', required=True)
+    parser.add_argument('--batch-size', type=int, default=1)
+    parser.add_argument('--samples-per-gpu', type=int)
+    parser.add_argument('--warmup-samples-per-gpu', type=int)
+    parser.add_argument('--steps', type=int, default=1000)
+    parser.add_argument('--lr', type=float, default=1e-6)
+    parser.add_argument('--warmup-steps', type=int, default=50)
+    parser.add_argument('--validate-every', type=int, default=50)
+    parser.add_argument('--checkpoint-every', type=int, default=500)
+    parser.add_argument('--seed', type=int, default=43)
+    parser.add_argument('--resume-checkpoint')
+    parser.add_argument('--evaluate-only', action='store_true')
+    args = parser.parse_args()
+    if args.batch_size < 1 or (args.samples_per_gpu is not None and args.samples_per_gpu < 1) or (args.warmup_samples_per_gpu is not None and args.warmup_samples_per_gpu < 1):
+        parser.error('batch size and optional sample budgets must be positive')
+    if min(args.steps, args.validate_every, args.checkpoint_every) < 1 or args.lr <= 0:
+        parser.error('steps, intervals and lr must be positive')
+    rank = int(os.environ.get('LOCAL_RANK', 0))
+    torch.cuda.set_device(rank)
+    dist.init_process_group('nccl')
+    if dist.get_world_size() < 2:
+        raise RuntimeError('Full DiT training requires at least two GPUs for FSDP')
+    torch.manual_seed(args.seed)
+    random.seed(args.seed + dist.get_rank())
+    out, lora_dir = Path(args.output_dir), Path(args.lora_run_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    manifest_bytes = (lora_dir / 'dataset_manifest.json').read_bytes()
+    manifest_hash = hashlib.sha256(manifest_bytes).hexdigest()
+    manifest = json.loads(manifest_bytes)
+    assert manifest['conditioning_contract'] == 'rgb_anchor_plus_per_frame_lidar_v1'
+    assert manifest['single_sequence_all_clips']['sequence'] == 'sequence_0004'
+    if (out / 'dataset_manifest.json').exists():
+        assert (out / 'dataset_manifest.json').read_bytes() == manifest_bytes
+    elif dist.get_rank() == 0:
+        (out / 'dataset_manifest.json').write_bytes(manifest_bytes)
+    objective = SimpleNamespace(height=manifest['height'], width=manifest['width'], model_fps=manifest['fps'])
+    samples = {split: [torch.load(lora_dir / 'latents' / (clip['name'] + '.pt'), weights_only=True)
+                      for clip in manifest['clips'] if clip['split'] == split] for split in ('train', 'validation')}
+    model = load_model_by_config('GEN3C_Cosmos_7B', 'cosmos_predict1/diffusion/config/config.py', DiffusionGen3CModel)
+    load_network_model(model, str(Path(args.checkpoint_dir) / 'Gen3C-Cosmos-7B/model.pt'))
+    payload = load_adapter(model, args.init_adapter)
+    assert payload['args']['conditioning_contract'] == manifest['conditioning_contract']
+    merged = merge_adapter(model.net)
+    del payload
+    count = sum(p.numel() for p in model.net.parameters())
+    assert all(p.requires_grad for p in model.net.parameters()) and count > 6_000_000_000
+    block_type = type(next(iter(model.net.blocks.values())))
+    net = FSDP(model.net, auto_wrap_policy=ModuleWrapPolicy({block_type}),
+               sharding_strategy=ShardingStrategy.FULL_SHARD,
+               mixed_precision=MixedPrecision(param_dtype=torch.bfloat16, reduce_dtype=torch.float32),
+               device_id=rank, use_orig_params=True, sync_module_states=True, limit_all_gathers=True)
+    apply_activation_checkpointing(net,
+        checkpoint_wrapper_fn=functools.partial(checkpoint_wrapper, checkpoint_impl=CheckpointImpl.NO_REENTRANT),
+        check_fn=lambda module: isinstance(module, block_type))
+    model.model['net'] = net
+    optimizer = torch.optim.AdamW(net.parameters(), lr=args.lr, weight_decay=0.01, fused=True)
+    state = TrainingState(net, optimizer)
+    start_step = 0
+    resumed = None
+    if args.resume_checkpoint:
+        directory = Path(args.resume_checkpoint)
+        resumed = json.loads((directory / 'complete.json').read_text())
+        assert resumed['manifest_sha256'] == manifest_hash
+        assert resumed['world_size'] == dist.get_world_size(), 'RNG-exact resume currently requires the same world size'
+        for key in ('lr', 'warmup_steps', 'seed'):
+            assert resumed['args'][key] == getattr(args, key), f'Resume hyperparameter mismatch: {key}'
+        dcp.load({'training': state}, checkpoint_id=directory)
+        rng = torch.load(directory / f'rng_rank_{dist.get_rank()}.pt', weights_only=False)
+        random.setstate(rng['python'])
+        torch.set_rng_state(rng['torch'])
+        torch.cuda.set_rng_state(rng['cuda'])
+        start_step = resumed['step']
+        assert resumed['args'].get('warmup_samples_per_gpu') == args.warmup_samples_per_gpu
+    samples_seen = int(resumed['metrics'].get('samples_seen_per_gpu',
+        start_step * int(resumed['args'].get('batch_size', 1)))) if resumed else 0
+    if args.samples_per_gpu is not None:
+        if samples_seen > args.samples_per_gpu:
+            raise ValueError('Checkpoint already exceeds the requested sample budget')
+        args.steps = start_step + math.ceil((args.samples_per_gpu - samples_seen) / args.batch_size)
+    if dist.get_rank() == 0:
+        atomic_json(out / 'run_config.json', {'args': vars(args), 'trainable_dit_parameters': count,
+                    'merged_projections': merged, 'world_size': dist.get_world_size(),
+                    'parameter_storage': 'FP32 master parameters with BF16 FSDP forward/backward',
+                    'manifest_sha256': manifest_hash})
+    baseline = validate(model, samples['validation'], objective)
+    if not math.isfinite(baseline):
+        raise RuntimeError('Nonfinite full DiT validation loss')
+    if args.evaluate_only:
+        if resumed is None:
+            raise RuntimeError('--evaluate-only requires --resume-checkpoint')
+        expected = resumed['metrics']['validation_loss']
+        assert abs(baseline - expected) <= 1e-5, (baseline, expected)
+        if dist.get_rank() == 0:
+            atomic_json(out / 'checkpoint_reload_verification.json', {'passed': True, 'checkpoint': args.resume_checkpoint,
+                        'expected_validation_loss': expected, 'reloaded_validation_loss': baseline})
+        dist.destroy_process_group()
+        return
+    net.train()
+    probe_parameter = next(p for p in net.parameters() if p.numel() >= 1024)
+    probe = probe_parameter.detach().flatten()[:1024].clone()
+    started = time.perf_counter()
+    torch.cuda.reset_peak_memory_stats()
+    last = {'step': start_step, 'validation_loss': baseline}
+    if dist.get_rank() == 0:
+        print(json.dumps({'event': 'full_dit_ready', 'trainable_parameters': count, 'baseline_validation_loss': baseline}), flush=True)
+    for step in range(start_step + 1, args.steps + 1):
+        optimizer.zero_grad(set_to_none=True)
+        effective_batch = args.batch_size if args.samples_per_gpu is None else min(args.batch_size, args.samples_per_gpu - samples_seen)
+        warmup_progress = (samples_seen + effective_batch) / args.warmup_samples_per_gpu if args.warmup_samples_per_gpu else step / max(1, args.warmup_steps)
+        learning_rate = args.lr * min(1.0, warmup_progress)
+        for group in optimizer.param_groups:
+            group['lr'] = learning_rate
+        selected = [random.choice(samples['train']) for _ in range(effective_batch)]
+        sample = selected[0] if effective_batch == 1 else {
+            key: torch.cat([clip[key] for clip in selected], dim=0) for key in ('target', 'geometry')}
+        loss = loss_on_clip(model, net, sample, objective)
+        if not torch.isfinite(loss):
+            raise RuntimeError(f'Nonfinite loss at step {step}')
+        loss.backward()
+        grad_norm = net.clip_grad_norm_(1.0)
+        if not torch.isfinite(grad_norm) or grad_norm.item() == 0:
+            raise RuntimeError(f'Invalid full DiT gradient at step {step}: {grad_norm}')
+        optimizer.step()
+        samples_seen += effective_batch
+        mean_loss = loss.detach().clone()
+        dist.all_reduce(mean_loss)
+        mean_loss /= dist.get_world_size()
+        last = {'step': step, 'train_loss': mean_loss.item(), 'grad_norm': grad_norm.item(),
+                'lr': learning_rate, 'batch_size_per_gpu': effective_batch,
+                'samples_seen_per_gpu': samples_seen, 'samples_seen_global': samples_seen * dist.get_world_size(),
+                'elapsed_seconds': time.perf_counter()-started,
+                'peak_gpu_memory_bytes': torch.cuda.max_memory_allocated()}
+        checkpoint_due = step % args.checkpoint_every == 0 or step == args.steps
+        if step % args.validate_every == 0 or checkpoint_due:
+            last['validation_loss'] = validate(model, samples['validation'], objective)
+        if checkpoint_due:
+            optimizer.zero_grad(set_to_none=True)
+            save_checkpoint(out, state, step, args, last, manifest_hash)
+        if dist.get_rank() == 0:
+            with (out / 'metrics.jsonl').open('a') as log:
+                log.write(json.dumps(last) + '\n')
+            atomic_json(out / 'status.json', {'state': 'training', 'updated_at': time.time(), **last})
+            print(json.dumps(last), flush=True)
+    changed = not torch.equal(probe, probe_parameter.detach().flatten()[:1024])
+    if args.steps > start_step and not changed:
+        raise RuntimeError('Full DiT parameter probe did not change')
+    if dist.get_rank() == 0:
+        atomic_json(out / 'training_summary.json', {'completed_steps': args.steps, 'samples_seen_per_gpu': samples_seen,
+                    'samples_seen_global': samples_seen * dist.get_world_size(), 'target_samples_per_gpu': args.samples_per_gpu,
+                    'trainable_dit_parameters': count, 'parameter_probe_changed': changed,
+                    'baseline_validation_loss': baseline, 'final_metrics': last,
+                    'training_seconds': time.perf_counter()-started,
+                    'limitation': 'Only sequence_0004; overlapping windows measure fitting, not generalization.'})
+        atomic_json(out / 'status.json', {'state': 'completed', 'updated_at': time.time(), **last})
+    dist.barrier()
+    dist.destroy_process_group()
+
+
+if __name__ == '__main__':
+    main()
